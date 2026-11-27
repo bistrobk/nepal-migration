@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+# raw downloads (~73 MB, some files over 20 MB); see data-check.md for where each came from
+raw/
+# private note, no longer used
+ipums-request.md
+.Rhistory
+# LinkedIn draft, not part of the project
+linkedin-post.md

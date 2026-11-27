@@ -1,0 +1,976 @@
+district,fy,type,male,female,total,source
+Achham,2008/09,new,45,0,45,Status Report 2015-17
+Arghakhanchi,2008/09,new,1272,4,1276,Status Report 2015-17
+Baglung,2008/09,new,2528,10,2538,Status Report 2015-17
+Baitadi,2008/09,new,420,2,422,Status Report 2015-17
+Bajhang,2008/09,new,55,0,55,Status Report 2015-17
+Bajura,2008/09,new,100,0,100,Status Report 2015-17
+Banke,2008/09,new,984,9,993,Status Report 2015-17
+Bara,2008/09,new,1767,7,1774,Status Report 2015-17
+Bardiya,2008/09,new,736,1,737,Status Report 2015-17
+Bhaktapur,2008/09,new,787,18,805,Status Report 2015-17
+Bhojpur,2008/09,new,2464,16,2480,Status Report 2015-17
+Chitawan,2008/09,new,4279,41,4320,Status Report 2015-17
+Dadeldhura,2008/09,new,284,0,284,Status Report 2015-17
+Dailekh,2008/09,new,264,1,265,Status Report 2015-17
+Dang,2008/09,new,3697,10,3707,Status Report 2015-17
+Darchula,2008/09,new,198,0,198,Status Report 2015-17
+Dhading,2008/09,new,2376,20,2396,Status Report 2015-17
+Dhankuta,2008/09,new,2162,10,2172,Status Report 2015-17
+Dhanusa,2008/09,new,10947,3,10950,Status Report 2015-17
+Dolakha,2008/09,new,1500,30,1530,Status Report 2015-17
+Dolpa,2008/09,new,24,0,24,Status Report 2015-17
+Doti,2008/09,new,76,0,76,Status Report 2015-17
+Gorkha,2008/09,new,3080,20,3100,Status Report 2015-17
+Gulmi,2008/09,new,1724,11,1735,Status Report 2015-17
+Humla,2008/09,new,16,1,17,Status Report 2015-17
+Ilam,2008/09,new,3344,27,3371,Status Report 2015-17
+Jajarkot,2008/09,new,252,0,252,Status Report 2015-17
+Jhapa,2008/09,new,9412,123,9535,Status Report 2015-17
+Jumla,2008/09,new,29,0,29,Status Report 2015-17
+Kailali,2008/09,new,578,6,584,Status Report 2015-17
+Kalikot,2008/09,new,59,0,59,Status Report 2015-17
+Kanchanpur,2008/09,new,669,1,670,Status Report 2015-17
+Kapilbastu,2008/09,new,1220,4,1224,Status Report 2015-17
+Kaski,2008/09,new,3781,43,3824,Status Report 2015-17
+Kathmandu,2008/09,new,2140,75,2215,Status Report 2015-17
+Kavrepalanchok,2008/09,new,2507,57,2564,Status Report 2015-17
+Khotang,2008/09,new,2869,16,2885,Status Report 2015-17
+Lalitpur,2008/09,new,1097,26,1123,Status Report 2015-17
+Lamjung,2008/09,new,2293,21,2314,Status Report 2015-17
+Mahottari,2008/09,new,6136,0,6136,Status Report 2015-17
+Makwanpur,2008/09,new,2806,59,2865,Status Report 2015-17
+Manang,2008/09,new,99,0,99,Status Report 2015-17
+Morang,2008/09,new,6884,99,6983,Status Report 2015-17
+Mugu,2008/09,new,100,0,100,Status Report 2015-17
+Mustang,2008/09,new,73,1,74,Status Report 2015-17
+Myagdi,2008/09,new,1534,8,1542,Status Report 2015-17
+Nawalparasi,2008/09,new,5125,36,5161,Status Report 2015-17
+Nuwakot,2008/09,new,2324,46,2370,Status Report 2015-17
+Okhaldhunga,2008/09,new,1506,19,1525,Status Report 2015-17
+Palpa,2008/09,new,2481,10,2491,Status Report 2015-17
+Panchthar,2008/09,new,3232,34,3266,Status Report 2015-17
+Parbat,2008/09,new,1719,11,1730,Status Report 2015-17
+Parsa,2008/09,new,881,4,885,Status Report 2015-17
+Pyuthan,2008/09,new,930,5,935,Status Report 2015-17
+Ramechhap,2008/09,new,1589,27,1616,Status Report 2015-17
+Rasuwa,2008/09,new,438,13,451,Status Report 2015-17
+Rautahat,2008/09,new,1548,4,1552,Status Report 2015-17
+Rolpa,2008/09,new,2641,1,2642,Status Report 2015-17
+Rukum,2008/09,new,1260,4,1264,Status Report 2015-17
+Rupandehi,2008/09,new,3403,16,3419,Status Report 2015-17
+Salyan,2008/09,new,1962,0,1962,Status Report 2015-17
+Sankhuwasabha,2008/09,new,1976,13,1989,Status Report 2015-17
+Saptari,2008/09,new,4068,4,4072,Status Report 2015-17
+Sarlahi,2008/09,new,3454,24,3478,Status Report 2015-17
+Sindhuli,2008/09,new,2395,21,2416,Status Report 2015-17
+Sindhupalchok,2008/09,new,2523,157,2680,Status Report 2015-17
+Siraha,2008/09,new,7506,2,7508,Status Report 2015-17
+Solukhumbu,2008/09,new,765,13,778,Status Report 2015-17
+Sunsari,2008/09,new,4346,64,4410,Status Report 2015-17
+Surkhet,2008/09,new,584,2,586,Status Report 2015-17
+Syangja,2008/09,new,3294,17,3311,Status Report 2015-17
+Tanahu,2008/09,new,4395,16,4411,Status Report 2015-17
+Taplejung,2008/09,new,2075,6,2081,Status Report 2015-17
+Terhathum,2008/09,new,1451,10,1461,Status Report 2015-17
+Udayapur,2008/09,new,2946,43,2989,Status Report 2015-17
+Achham,2009/10,new,189,0,189,Status Report 2015-17
+Arghakhanchi,2009/10,new,1601,20,1621,Status Report 2015-17
+Baglung,2009/10,new,3068,13,3081,Status Report 2015-17
+Baitadi,2009/10,new,423,0,423,Status Report 2015-17
+Bajhang,2009/10,new,124,0,124,Status Report 2015-17
+Bajura,2009/10,new,114,0,114,Status Report 2015-17
+Banke,2009/10,new,1839,20,1859,Status Report 2015-17
+Bara,2009/10,new,2493,34,2527,Status Report 2015-17
+Bardiya,2009/10,new,1344,12,1356,Status Report 2015-17
+Bhaktapur,2009/10,new,623,19,642,Status Report 2015-17
+Bhojpur,2009/10,new,2619,38,2657,Status Report 2015-17
+Chitawan,2009/10,new,4205,61,4266,Status Report 2015-17
+Dadeldhura,2009/10,new,790,3,793,Status Report 2015-17
+Dailekh,2009/10,new,441,6,447,Status Report 2015-17
+Dang,2009/10,new,4965,35,5000,Status Report 2015-17
+Darchula,2009/10,new,330,4,334,Status Report 2015-17
+Dhading,2009/10,new,3719,58,3777,Status Report 2015-17
+Dhankuta,2009/10,new,2923,45,2968,Status Report 2015-17
+Dhanusa,2009/10,new,11933,9,11942,Status Report 2015-17
+Dolakha,2009/10,new,1599,108,1707,Status Report 2015-17
+Dolpa,2009/10,new,12,0,12,Status Report 2015-17
+Doti,2009/10,new,81,0,81,Status Report 2015-17
+Gorkha,2009/10,new,3293,55,3348,Status Report 2015-17
+Gulmi,2009/10,new,1994,11,2005,Status Report 2015-17
+Humla,2009/10,new,50,2,52,Status Report 2015-17
+Ilam,2009/10,new,4356,110,4466,Status Report 2015-17
+Jajarkot,2009/10,new,464,4,468,Status Report 2015-17
+Jhapa,2009/10,new,10337,281,10618,Status Report 2015-17
+Jumla,2009/10,new,37,0,37,Status Report 2015-17
+Kailali,2009/10,new,7362,23,7385,Status Report 2015-17
+Kalikot,2009/10,new,95,0,95,Status Report 2015-17
+Kanchanpur,2009/10,new,1168,11,1179,Status Report 2015-17
+Kapilbastu,2009/10,new,2172,20,2192,Status Report 2015-17
+Kaski,2009/10,new,3079,72,3151,Status Report 2015-17
+Kathmandu,2009/10,new,1425,121,1546,Status Report 2015-17
+Kavrepalanchok,2009/10,new,2599,155,2754,Status Report 2015-17
+Khotang,2009/10,new,3199,44,3243,Status Report 2015-17
+Lalitpur,2009/10,new,898,47,945,Status Report 2015-17
+Lamjung,2009/10,new,2407,43,2450,Status Report 2015-17
+Mahottari,2009/10,new,25168,55,25223,Status Report 2015-17
+Makwanpur,2009/10,new,3283,164,3447,Status Report 2015-17
+Manang,2009/10,new,109,1,110,Status Report 2015-17
+Morang,2009/10,new,9379,187,9566,Status Report 2015-17
+Mugu,2009/10,new,36,1,37,Status Report 2015-17
+Mustang,2009/10,new,34,2,36,Status Report 2015-17
+Myagdi,2009/10,new,1699,16,1715,Status Report 2015-17
+Nawalparasi,2009/10,new,6397,64,6461,Status Report 2015-17
+Nuwakot,2009/10,new,2346,133,2479,Status Report 2015-17
+Okhaldhunga,2009/10,new,1633,35,1668,Status Report 2015-17
+Palpa,2009/10,new,2795,27,2822,Status Report 2015-17
+Panchthar,2009/10,new,4039,54,4093,Status Report 2015-17
+Parbat,2009/10,new,1698,18,1716,Status Report 2015-17
+Parsa,2009/10,new,1183,11,1194,Status Report 2015-17
+Pyuthan,2009/10,new,1104,4,1108,Status Report 2015-17
+Ramechhap,2009/10,new,1834,73,1907,Status Report 2015-17
+Rasuwa,2009/10,new,517,38,555,Status Report 2015-17
+Rautahat,2009/10,new,2120,14,2134,Status Report 2015-17
+Rolpa,2009/10,new,3153,11,3164,Status Report 2015-17
+Rukum,2009/10,new,1615,7,1622,Status Report 2015-17
+Rupandehi,2009/10,new,4122,41,4163,Status Report 2015-17
+Salyan,2009/10,new,3134,18,3152,Status Report 2015-17
+Sankhuwasabha,2009/10,new,2639,39,2678,Status Report 2015-17
+Saptari,2009/10,new,7276,10,7286,Status Report 2015-17
+Sarlahi,2009/10,new,5130,70,5200,Status Report 2015-17
+Sindhuli,2009/10,new,3235,97,3332,Status Report 2015-17
+Sindhupalchok,2009/10,new,2470,344,2814,Status Report 2015-17
+Siraha,2009/10,new,9532,11,9543,Status Report 2015-17
+Solukhumbu,2009/10,new,868,53,921,Status Report 2015-17
+Sunsari,2009/10,new,5776,147,5923,Status Report 2015-17
+Surkhet,2009/10,new,1073,6,1079,Status Report 2015-17
+Syangja,2009/10,new,3267,25,3292,Status Report 2015-17
+Tanahu,2009/10,new,4853,33,4886,Status Report 2015-17
+Taplejung,2009/10,new,2234,38,2272,Status Report 2015-17
+Terhathum,2009/10,new,1752,15,1767,Status Report 2015-17
+Udayapur,2009/10,new,3887,94,3981,Status Report 2015-17
+Achham,2010/11,new,304,5,309,Status Report 2015-17
+Arghakhanchi,2010/11,new,1967,17,1984,Status Report 2015-17
+Baglung,2010/11,new,4150,16,4166,Status Report 2015-17
+Baitadi,2010/11,new,463,0,463,Status Report 2015-17
+Bajhang,2010/11,new,158,0,158,Status Report 2015-17
+Bajura,2010/11,new,80,0,80,Status Report 2015-17
+Banke,2010/11,new,2401,15,2416,Status Report 2015-17
+Bara,2010/11,new,3621,18,3639,Status Report 2015-17
+Bardiya,2010/11,new,1973,22,1995,Status Report 2015-17
+Bhaktapur,2010/11,new,966,22,988,Status Report 2015-17
+Bhojpur,2010/11,new,2736,52,2788,Status Report 2015-17
+Chitawan,2010/11,new,4769,72,4841,Status Report 2015-17
+Dadeldhura,2010/11,new,775,3,778,Status Report 2015-17
+Dailekh,2010/11,new,550,3,553,Status Report 2015-17
+Dang,2010/11,new,5134,35,5169,Status Report 2015-17
+Darchula,2010/11,new,294,1,295,Status Report 2015-17
+Dhading,2010/11,new,4964,51,5015,Status Report 2015-17
+Dhankuta,2010/11,new,2473,41,2514,Status Report 2015-17
+Dhanusa,2010/11,new,11911,12,11923,Status Report 2015-17
+Dolakha,2010/11,new,1695,59,1754,Status Report 2015-17
+Dolpa,2010/11,new,11,0,11,Status Report 2015-17
+Doti,2010/11,new,105,0,105,Status Report 2015-17
+Gorkha,2010/11,new,3664,53,3717,Status Report 2015-17
+Gulmi,2010/11,new,2755,35,2790,Status Report 2015-17
+Humla,2010/11,new,59,1,60,Status Report 2015-17
+Ilam,2010/11,new,4282,99,4381,Status Report 2015-17
+Jajarkot,2010/11,new,888,4,892,Status Report 2015-17
+Jhapa,2010/11,new,10655,349,11004,Status Report 2015-17
+Jumla,2010/11,new,46,0,46,Status Report 2015-17
+Kailali,2010/11,new,9340,32,9372,Status Report 2015-17
+Kalikot,2010/11,new,89,0,89,Status Report 2015-17
+Kanchanpur,2010/11,new,1693,12,1705,Status Report 2015-17
+Kapilbastu,2010/11,new,2978,16,2994,Status Report 2015-17
+Kaski,2010/11,new,3945,63,4008,Status Report 2015-17
+Kathmandu,2010/11,new,2182,143,2325,Status Report 2015-17
+Kavrepalanchok,2010/11,new,2763,80,2843,Status Report 2015-17
+Khotang,2010/11,new,3606,42,3648,Status Report 2015-17
+Lalitpur,2010/11,new,1013,47,1060,Status Report 2015-17
+Lamjung,2010/11,new,2911,37,2948,Status Report 2015-17
+Mahottari,2010/11,new,13679,8,13687,Status Report 2015-17
+Makwanpur,2010/11,new,3514,121,3635,Status Report 2015-17
+Manang,2010/11,new,39,1,40,Status Report 2015-17
+Morang,2010/11,new,10148,251,10399,Status Report 2015-17
+Mugu,2010/11,new,51,0,51,Status Report 2015-17
+Mustang,2010/11,new,31,0,31,Status Report 2015-17
+Myagdi,2010/11,new,2268,38,2306,Status Report 2015-17
+Nawalparasi,2010/11,new,7988,79,8067,Status Report 2015-17
+Nuwakot,2010/11,new,2697,77,2774,Status Report 2015-17
+Okhaldhunga,2010/11,new,1869,35,1904,Status Report 2015-17
+Palpa,2010/11,new,3336,24,3360,Status Report 2015-17
+Panchthar,2010/11,new,4015,58,4073,Status Report 2015-17
+Parbat,2010/11,new,2411,20,2431,Status Report 2015-17
+Parsa,2010/11,new,1730,13,1743,Status Report 2015-17
+Pyuthan,2010/11,new,1591,7,1598,Status Report 2015-17
+Ramechhap,2010/11,new,2183,58,2241,Status Report 2015-17
+Rasuwa,2010/11,new,377,14,391,Status Report 2015-17
+Rautahat,2010/11,new,2867,6,2873,Status Report 2015-17
+Rolpa,2010/11,new,3243,6,3249,Status Report 2015-17
+Rukum,2010/11,new,1982,11,1993,Status Report 2015-17
+Rupandehi,2010/11,new,5375,53,5428,Status Report 2015-17
+Salyan,2010/11,new,3690,9,3699,Status Report 2015-17
+Sankhuwasabha,2010/11,new,2685,31,2716,Status Report 2015-17
+Saptari,2010/11,new,7466,14,7480,Status Report 2015-17
+Sarlahi,2010/11,new,5688,31,5719,Status Report 2015-17
+Sindhuli,2010/11,new,3770,58,3828,Status Report 2015-17
+Sindhupalchok,2010/11,new,2356,141,2497,Status Report 2015-17
+Siraha,2010/11,new,10283,7,10290,Status Report 2015-17
+Solukhumbu,2010/11,new,940,32,972,Status Report 2015-17
+Sunsari,2010/11,new,6463,157,6620,Status Report 2015-17
+Surkhet,2010/11,new,1578,8,1586,Status Report 2015-17
+Syangja,2010/11,new,4286,41,4327,Status Report 2015-17
+Tanahu,2010/11,new,5353,29,5382,Status Report 2015-17
+Taplejung,2010/11,new,2072,31,2103,Status Report 2015-17
+Terhathum,2010/11,new,1868,18,1886,Status Report 2015-17
+Udayapur,2010/11,new,3690,82,3772,Status Report 2015-17
+Achham,2011/12,new,449,2,451,Status Report 2015-17
+Arghakhanchi,2011/12,new,2156,27,2183,Status Report 2015-17
+Baglung,2011/12,new,4803,47,4850,Status Report 2015-17
+Baitadi,2011/12,new,554,1,555,Status Report 2015-17
+Bajhang,2011/12,new,192,0,192,Status Report 2015-17
+Bajura,2011/12,new,176,3,179,Status Report 2015-17
+Banke,2011/12,new,2513,25,2538,Status Report 2015-17
+Bara,2011/12,new,4120,38,4158,Status Report 2015-17
+Bardiya,2011/12,new,1927,34,1961,Status Report 2015-17
+Bhaktapur,2011/12,new,1205,49,1254,Status Report 2015-17
+Bhojpur,2011/12,new,3218,89,3307,Status Report 2015-17
+Chitawan,2011/12,new,5662,172,5834,Status Report 2015-17
+Dadeldhura,2011/12,new,1596,16,1612,Status Report 2015-17
+Dailekh,2011/12,new,667,5,672,Status Report 2015-17
+Dang,2011/12,new,5028,52,5080,Status Report 2015-17
+Darchula,2011/12,new,365,1,366,Status Report 2015-17
+Dhading,2011/12,new,5340,139,5479,Status Report 2015-17
+Dhankuta,2011/12,new,2635,56,2691,Status Report 2015-17
+Dhanusa,2011/12,new,11622,21,11643,Status Report 2015-17
+Dolakha,2011/12,new,2207,154,2361,Status Report 2015-17
+Dolpa,2011/12,new,9,0,9,Status Report 2015-17
+Doti,2011/12,new,206,1,207,Status Report 2015-17
+Gorkha,2011/12,new,4284,131,4415,Status Report 2015-17
+Gulmi,2011/12,new,2917,44,2961,Status Report 2015-17
+Humla,2011/12,new,109,4,113,Status Report 2015-17
+Ilam,2011/12,new,4770,265,5035,Status Report 2015-17
+Jajarkot,2011/12,new,814,6,820,Status Report 2015-17
+Jhapa,2011/12,new,11131,647,11778,Status Report 2015-17
+Jumla,2011/12,new,69,0,69,Status Report 2015-17
+Kailali,2011/12,new,7231,71,7302,Status Report 2015-17
+Kalikot,2011/12,new,146,5,151,Status Report 2015-17
+Kanchanpur,2011/12,new,1464,18,1482,Status Report 2015-17
+Kapilbastu,2011/12,new,3117,35,3152,Status Report 2015-17
+Kaski,2011/12,new,4249,116,4365,Status Report 2015-17
+Kathmandu,2011/12,new,3099,247,3346,Status Report 2015-17
+Kavrepalanchok,2011/12,new,4171,201,4372,Status Report 2015-17
+Khotang,2011/12,new,4067,116,4183,Status Report 2015-17
+Lalitpur,2011/12,new,1718,73,1791,Status Report 2015-17
+Lamjung,2011/12,new,3034,66,3100,Status Report 2015-17
+Mahottari,2011/12,new,9452,24,9476,Status Report 2015-17
+Makwanpur,2011/12,new,4592,240,4832,Status Report 2015-17
+Manang,2011/12,new,25,4,29,Status Report 2015-17
+Morang,2011/12,new,10354,440,10794,Status Report 2015-17
+Mugu,2011/12,new,47,4,51,Status Report 2015-17
+Mustang,2011/12,new,18,4,22,Status Report 2015-17
+Myagdi,2011/12,new,2364,36,2400,Status Report 2015-17
+Nawalparasi,2011/12,new,8343,162,8505,Status Report 2015-17
+Nuwakot,2011/12,new,3645,186,3831,Status Report 2015-17
+Okhaldhunga,2011/12,new,1905,86,1991,Status Report 2015-17
+Palpa,2011/12,new,4131,54,4185,Status Report 2015-17
+Panchthar,2011/12,new,3882,121,4003,Status Report 2015-17
+Parbat,2011/12,new,2890,31,2921,Status Report 2015-17
+Parsa,2011/12,new,2225,19,2244,Status Report 2015-17
+Pyuthan,2011/12,new,1561,10,1571,Status Report 2015-17
+Ramechhap,2011/12,new,3100,142,3242,Status Report 2015-17
+Rasuwa,2011/12,new,561,85,646,Status Report 2015-17
+Rautahat,2011/12,new,3277,21,3298,Status Report 2015-17
+Rolpa,2011/12,new,3665,21,3686,Status Report 2015-17
+Rukum,2011/12,new,2356,38,2394,Status Report 2015-17
+Rupandehi,2011/12,new,5867,119,5986,Status Report 2015-17
+Salyan,2011/12,new,4896,54,4950,Status Report 2015-17
+Sankhuwasabha,2011/12,new,2247,44,2291,Status Report 2015-17
+Saptari,2011/12,new,7314,18,7332,Status Report 2015-17
+Sarlahi,2011/12,new,5655,68,5723,Status Report 2015-17
+Sindhuli,2011/12,new,4918,173,5091,Status Report 2015-17
+Sindhupalchok,2011/12,new,3284,498,3782,Status Report 2015-17
+Siraha,2011/12,new,9212,11,9223,Status Report 2015-17
+Solukhumbu,2011/12,new,1093,118,1211,Status Report 2015-17
+Sunsari,2011/12,new,7325,298,7623,Status Report 2015-17
+Surkhet,2011/12,new,1349,7,1356,Status Report 2015-17
+Syangja,2011/12,new,4604,82,4686,Status Report 2015-17
+Tanahu,2011/12,new,6208,62,6270,Status Report 2015-17
+Taplejung,2011/12,new,2036,78,2114,Status Report 2015-17
+Terhathum,2011/12,new,1949,34,1983,Status Report 2015-17
+Udayapur,2011/12,new,4144,127,4271,Status Report 2015-17
+Achham,2012/13,new,549,7,556,Status Report 2015-17
+Arghakhanchi,2012/13,new,3346,79,3425,Status Report 2015-17
+Baglung,2012/13,new,5797,94,5891,Status Report 2015-17
+Baitadi,2012/13,new,1358,3,1361,Status Report 2015-17
+Bajhang,2012/13,new,469,1,470,Status Report 2015-17
+Bajura,2012/13,new,359,4,363,Status Report 2015-17
+Banke,2012/13,new,4714,101,4815,Status Report 2015-17
+Bara,2012/13,new,7034,166,7200,Status Report 2015-17
+Bardiya,2012/13,new,3748,106,3854,Status Report 2015-17
+Bhaktapur,2012/13,new,1399,96,1495,Status Report 2015-17
+Bhojpur,2012/13,new,4926,269,5195,Status Report 2015-17
+Chitawan,2012/13,new,8937,469,9406,Status Report 2015-17
+Dadeldhura,2012/13,new,1036,13,1049,Status Report 2015-17
+Dailekh,2012/13,new,1352,23,1375,Status Report 2015-17
+Dang,2012/13,new,8001,196,8197,Status Report 2015-17
+Darchula,2012/13,new,672,4,676,Status Report 2015-17
+Dhading,2012/13,new,6971,362,7333,Status Report 2015-17
+Dhankuta,2012/13,new,3995,192,4187,Status Report 2015-17
+Dhanusa,2012/13,new,18847,47,18894,Status Report 2015-17
+Dolakha,2012/13,new,3710,436,4146,Status Report 2015-17
+Dolpa,2012/13,new,13,1,14,Status Report 2015-17
+Doti,2012/13,new,453,4,457,Status Report 2015-17
+Gorkha,2012/13,new,5622,286,5908,Status Report 2015-17
+Gulmi,2012/13,new,5233,137,5370,Status Report 2015-17
+Humla,2012/13,new,43,2,45,Status Report 2015-17
+Ilam,2012/13,new,6035,565,6600,Status Report 2015-17
+Jajarkot,2012/13,new,1335,7,1342,Status Report 2015-17
+Jhapa,2012/13,new,16561,1413,17974,Status Report 2015-17
+Jumla,2012/13,new,173,5,178,Status Report 2015-17
+Kailali,2012/13,new,2483,89,2572,Status Report 2015-17
+Kalikot,2012/13,new,489,3,492,Status Report 2015-17
+Kanchanpur,2012/13,new,2904,52,2956,Status Report 2015-17
+Kapilbastu,2012/13,new,6357,80,6437,Status Report 2015-17
+Kaski,2012/13,new,6354,274,6628,Status Report 2015-17
+Kathmandu,2012/13,new,5267,685,5952,Status Report 2015-17
+Kavrepalanchok,2012/13,new,7280,732,8012,Status Report 2015-17
+Khotang,2012/13,new,6219,255,6474,Status Report 2015-17
+Lalitpur,2012/13,new,2365,215,2580,Status Report 2015-17
+Lamjung,2012/13,new,4335,150,4485,Status Report 2015-17
+Mahottari,2012/13,new,12560,46,12606,Status Report 2015-17
+Makwanpur,2012/13,new,7734,793,8527,Status Report 2015-17
+Manang,2012/13,new,17,4,21,Status Report 2015-17
+Morang,2012/13,new,15789,1002,16791,Status Report 2015-17
+Mugu,2012/13,new,77,3,80,Status Report 2015-17
+Mustang,2012/13,new,38,10,48,Status Report 2015-17
+Myagdi,2012/13,new,3270,106,3376,Status Report 2015-17
+Nawalparasi,2012/13,new,11940,370,12310,Status Report 2015-17
+Nuwakot,2012/13,new,6043,692,6735,Status Report 2015-17
+Okhaldhunga,2012/13,new,3062,200,3262,Status Report 2015-17
+Palpa,2012/13,new,5392,128,5520,Status Report 2015-17
+Panchthar,2012/13,new,5591,311,5902,Status Report 2015-17
+Parbat,2012/13,new,3746,83,3829,Status Report 2015-17
+Parsa,2012/13,new,3717,87,3804,Status Report 2015-17
+Pyuthan,2012/13,new,2610,35,2645,Status Report 2015-17
+Ramechhap,2012/13,new,4255,435,4690,Status Report 2015-17
+Rasuwa,2012/13,new,875,190,1065,Status Report 2015-17
+Rautahat,2012/13,new,6524,82,6606,Status Report 2015-17
+Rolpa,2012/13,new,5586,68,5654,Status Report 2015-17
+Rukum,2012/13,new,3344,55,3399,Status Report 2015-17
+Rupandehi,2012/13,new,10557,293,10850,Status Report 2015-17
+Salyan,2012/13,new,5168,88,5256,Status Report 2015-17
+Sankhuwasabha,2012/13,new,3381,163,3544,Status Report 2015-17
+Saptari,2012/13,new,11244,29,11273,Status Report 2015-17
+Sarlahi,2012/13,new,10064,271,10335,Status Report 2015-17
+Sindhuli,2012/13,new,6292,406,6698,Status Report 2015-17
+Sindhupalchok,2012/13,new,5970,1725,7695,Status Report 2015-17
+Siraha,2012/13,new,13917,27,13944,Status Report 2015-17
+Solukhumbu,2012/13,new,1608,262,1870,Status Report 2015-17
+Sunsari,2012/13,new,10984,611,11595,Status Report 2015-17
+Surkhet,2012/13,new,2825,73,2898,Status Report 2015-17
+Syangja,2012/13,new,7615,163,7778,Status Report 2015-17
+Tanahu,2012/13,new,8211,165,8376,Status Report 2015-17
+Taplejung,2012/13,new,2861,146,3007,Status Report 2015-17
+Terhathum,2012/13,new,2864,84,2948,Status Report 2015-17
+Udayapur,2012/13,new,6013,347,6360,Status Report 2015-17
+Achham,2013/14,new,767,0,767,Status Report 2015-17
+Arghakhanchi,2013/14,new,3558,51,3609,Status Report 2015-17
+Baglung,2013/14,new,5768,88,5856,Status Report 2015-17
+Baitadi,2013/14,new,1756,3,1759,Status Report 2015-17
+Bajhang,2013/14,new,671,1,672,Status Report 2015-17
+Bajura,2013/14,new,521,5,526,Status Report 2015-17
+Banke,2013/14,new,5518,63,5581,Status Report 2015-17
+Bara,2013/14,new,8783,145,8928,Status Report 2015-17
+Bardiya,2013/14,new,4298,87,4385,Status Report 2015-17
+Bhaktapur,2013/14,new,1511,92,1603,Status Report 2015-17
+Bhojpur,2013/14,new,5707,226,5933,Status Report 2015-17
+Chitawan,2013/14,new,9141,406,9547,Status Report 2015-17
+Dadeldhura,2013/14,new,1132,3,1135,Status Report 2015-17
+Dailekh,2013/14,new,2009,27,2036,Status Report 2015-17
+Dang,2013/14,new,9829,165,9994,Status Report 2015-17
+Darchula,2013/14,new,935,7,942,Status Report 2015-17
+Dhading,2013/14,new,7342,394,7736,Status Report 2015-17
+Dhankuta,2013/14,new,4369,172,4541,Status Report 2015-17
+Dhanusa,2013/14,new,21305,52,21357,Status Report 2015-17
+Dolakha,2013/14,new,4139,492,4631,Status Report 2015-17
+Dolpa,2013/14,new,22,1,23,Status Report 2015-17
+Doti,2013/14,new,611,1,612,Status Report 2015-17
+Gorkha,2013/14,new,6131,249,6380,Status Report 2015-17
+Gulmi,2013/14,new,5000,82,5082,Status Report 2015-17
+Humla,2013/14,new,84,2,86,Status Report 2015-17
+Ilam,2013/14,new,6140,467,6607,Status Report 2015-17
+Jajarkot,2013/14,new,1888,11,1899,Status Report 2015-17
+Jhapa,2013/14,new,17504,1151,18655,Status Report 2015-17
+Jumla,2013/14,new,297,0,297,Status Report 2015-17
+Kailali,2013/14,new,3282,93,3375,Status Report 2015-17
+Kalikot,2013/14,new,724,3,727,Status Report 2015-17
+Kanchanpur,2013/14,new,3400,38,3438,Status Report 2015-17
+Kapilbastu,2013/14,new,7063,55,7118,Status Report 2015-17
+Kaski,2013/14,new,5722,222,5944,Status Report 2015-17
+Kathmandu,2013/14,new,5131,661,5792,Status Report 2015-17
+Kavrepalanchok,2013/14,new,7606,757,8363,Status Report 2015-17
+Khotang,2013/14,new,6975,272,7247,Status Report 2015-17
+Lalitpur,2013/14,new,2529,253,2782,Status Report 2015-17
+Lamjung,2013/14,new,4411,125,4536,Status Report 2015-17
+Mahottari,2013/14,new,15595,45,15640,Status Report 2015-17
+Makwanpur,2013/14,new,8731,828,9559,Status Report 2015-17
+Manang,2013/14,new,63,6,69,Status Report 2015-17
+Morang,2013/14,new,17098,731,17829,Status Report 2015-17
+Mugu,2013/14,new,139,5,144,Status Report 2015-17
+Mustang,2013/14,new,49,10,59,Status Report 2015-17
+Myagdi,2013/14,new,3140,115,3255,Status Report 2015-17
+Nawalparasi,2013/14,new,12722,270,12992,Status Report 2015-17
+Nuwakot,2013/14,new,6559,673,7232,Status Report 2015-17
+Okhaldhunga,2013/14,new,3680,158,3838,Status Report 2015-17
+Palpa,2013/14,new,5659,76,5735,Status Report 2015-17
+Panchthar,2013/14,new,5570,206,5776,Status Report 2015-17
+Parbat,2013/14,new,3675,56,3731,Status Report 2015-17
+Parsa,2013/14,new,6416,54,6470,Status Report 2015-17
+Pyuthan,2013/14,new,3365,30,3395,Status Report 2015-17
+Ramechhap,2013/14,new,5075,400,5475,Status Report 2015-17
+Rasuwa,2013/14,new,802,136,938,Status Report 2015-17
+Rautahat,2013/14,new,8794,64,8858,Status Report 2015-17
+Rolpa,2013/14,new,6096,78,6174,Status Report 2015-17
+Rukum,2013/14,new,3890,66,3956,Status Report 2015-17
+Rupandehi,2013/14,new,11538,162,11700,Status Report 2015-17
+Salyan,2013/14,new,6179,78,6257,Status Report 2015-17
+Sankhuwasabha,2013/14,new,3973,131,4104,Status Report 2015-17
+Saptari,2013/14,new,13393,25,13418,Status Report 2015-17
+Sarlahi,2013/14,new,13144,186,13330,Status Report 2015-17
+Sindhuli,2013/14,new,7150,331,7481,Status Report 2015-17
+Sindhupalchok,2013/14,new,7070,1233,8303,Status Report 2015-17
+Siraha,2013/14,new,17173,18,17191,Status Report 2015-17
+Solukhumbu,2013/14,new,1772,251,2023,Status Report 2015-17
+Sunsari,2013/14,new,12295,479,12774,Status Report 2015-17
+Surkhet,2013/14,new,3545,40,3585,Status Report 2015-17
+Syangja,2013/14,new,6859,115,6974,Status Report 2015-17
+Tanahu,2013/14,new,8212,149,8361,Status Report 2015-17
+Taplejung,2013/14,new,3176,133,3309,Status Report 2015-17
+Terhathum,2013/14,new,2956,93,3049,Status Report 2015-17
+Udayapur,2013/14,new,7295,337,7632,Status Report 2015-17
+Achham,2014/15,new,982,5,987,Status Report 2015-17
+Arghakhanchi,2014/15,new,3822,70,3892,Status Report 2015-17
+Baglung,2014/15,new,6284,99,6383,Status Report 2015-17
+Baitadi,2014/15,new,1826,7,1833,Status Report 2015-17
+Bajhang,2014/15,new,953,1,954,Status Report 2015-17
+Bajura,2014/15,new,732,4,736,Status Report 2015-17
+Banke,2014/15,new,5882,90,5972,Status Report 2015-17
+Bara,2014/15,new,8811,184,8995,Status Report 2015-17
+Bardiya,2014/15,new,4851,92,4943,Status Report 2015-17
+Bhaktapur,2014/15,new,1300,134,1434,Status Report 2015-17
+Bhojpur,2014/15,new,5723,288,6011,Status Report 2015-17
+Chitawan,2014/15,new,8267,414,8681,Status Report 2015-17
+Dadeldhura,2014/15,new,1295,9,1304,Status Report 2015-17
+Dailekh,2014/15,new,2181,18,2199,Status Report 2015-17
+Dang,2014/15,new,9922,249,10171,Status Report 2015-17
+Darchula,2014/15,new,1163,11,1174,Status Report 2015-17
+Dhading,2014/15,new,6965,463,7428,Status Report 2015-17
+Dhankuta,2014/15,new,4337,198,4535,Status Report 2015-17
+Dhanusa,2014/15,new,22193,46,22239,Status Report 2015-17
+Dolakha,2014/15,new,3958,536,4494,Status Report 2015-17
+Dolpa,2014/15,new,47,2,49,Status Report 2015-17
+Doti,2014/15,new,751,4,755,Status Report 2015-17
+Gorkha,2014/15,new,5942,283,6225,Status Report 2015-17
+Gulmi,2014/15,new,5589,101,5690,Status Report 2015-17
+Humla,2014/15,new,75,4,79,Status Report 2015-17
+Ilam,2014/15,new,5884,558,6442,Status Report 2015-17
+Jajarkot,2014/15,new,2122,19,2141,Status Report 2015-17
+Jhapa,2014/15,new,16839,1327,18166,Status Report 2015-17
+Jumla,2014/15,new,382,2,384,Status Report 2015-17
+Kailali,2014/15,new,3613,58,3671,Status Report 2015-17
+Kalikot,2014/15,new,799,7,806,Status Report 2015-17
+Kanchanpur,2014/15,new,3569,52,3621,Status Report 2015-17
+Kapilbastu,2014/15,new,7997,59,8056,Status Report 2015-17
+Kaski,2014/15,new,5482,222,5704,Status Report 2015-17
+Kathmandu,2014/15,new,4167,826,4993,Status Report 2015-17
+Kavrepalanchok,2014/15,new,7048,767,7815,Status Report 2015-17
+Khotang,2014/15,new,7219,311,7530,Status Report 2015-17
+Lalitpur,2014/15,new,2086,316,2402,Status Report 2015-17
+Lamjung,2014/15,new,4081,141,4222,Status Report 2015-17
+Mahottari,2014/15,new,16669,54,16723,Status Report 2015-17
+Makwanpur,2014/15,new,8272,893,9165,Status Report 2015-17
+Manang,2014/15,new,76,16,92,Status Report 2015-17
+Morang,2014/15,new,16771,852,17623,Status Report 2015-17
+Mugu,2014/15,new,258,3,261,Status Report 2015-17
+Mustang,2014/15,new,53,8,61,Status Report 2015-17
+Myagdi,2014/15,new,3111,111,3222,Status Report 2015-17
+Nawalparasi,2014/15,new,12489,271,12760,Status Report 2015-17
+Nuwakot,2014/15,new,6000,721,6721,Status Report 2015-17
+Okhaldhunga,2014/15,new,3896,233,4129,Status Report 2015-17
+Palpa,2014/15,new,5606,97,5703,Status Report 2015-17
+Panchthar,2014/15,new,5876,316,6192,Status Report 2015-17
+Parbat,2014/15,new,3597,67,3664,Status Report 2015-17
+Parsa,2014/15,new,6076,83,6159,Status Report 2015-17
+Pyuthan,2014/15,new,4055,36,4091,Status Report 2015-17
+Ramechhap,2014/15,new,4676,505,5181,Status Report 2015-17
+Rasuwa,2014/15,new,744,106,850,Status Report 2015-17
+Rautahat,2014/15,new,9630,70,9700,Status Report 2015-17
+Rolpa,2014/15,new,6698,93,6791,Status Report 2015-17
+Rukum,2014/15,new,4501,70,4571,Status Report 2015-17
+Rupandehi,2014/15,new,12134,181,12315,Status Report 2015-17
+Salyan,2014/15,new,6210,87,6297,Status Report 2015-17
+Sankhuwasabha,2014/15,new,3701,158,3859,Status Report 2015-17
+Saptari,2014/15,new,13967,41,14008,Status Report 2015-17
+Sarlahi,2014/15,new,14392,211,14603,Status Report 2015-17
+Sindhuli,2014/15,new,7319,387,7706,Status Report 2015-17
+Sindhupalchok,2014/15,new,5840,1137,6977,Status Report 2015-17
+Siraha,2014/15,new,17034,21,17055,Status Report 2015-17
+Solukhumbu,2014/15,new,1929,346,2275,Status Report 2015-17
+Sunsari,2014/15,new,12626,502,13128,Status Report 2015-17
+Surkhet,2014/15,new,3896,56,3952,Status Report 2015-17
+Syangja,2014/15,new,7066,172,7238,Status Report 2015-17
+Tanahu,2014/15,new,8037,176,8213,Status Report 2015-17
+Taplejung,2014/15,new,3210,159,3369,Status Report 2015-17
+Terhathum,2014/15,new,2997,95,3092,Status Report 2015-17
+Udayapur,2014/15,new,7318,340,7658,Status Report 2015-17
+Achham,2015/16,new,528,5,533,Status Report 2015-17
+Arghakhanchi,2015/16,new,3246,47,3293,Status Report 2015-17
+Baglung,2015/16,new,4841,72,4913,Status Report 2015-17
+Baitadi,2015/16,new,1168,7,1175,Status Report 2015-17
+Bajhang,2015/16,new,319,1,320,Status Report 2015-17
+Bajura,2015/16,new,470,6,476,Status Report 2015-17
+Banke,2015/16,new,5389,108,5497,Status Report 2015-17
+Bara,2015/16,new,7362,176,7538,Status Report 2015-17
+Bardiya,2015/16,new,4092,82,4174,Status Report 2015-17
+Bhaktapur,2015/16,new,968,134,1102,Status Report 2015-17
+Bhojpur,2015/16,new,4550,221,4771,Status Report 2015-17
+Chitawan,2015/16,new,6491,382,6873,Status Report 2015-17
+Dadeldhura,2015/16,new,677,7,684,Status Report 2015-17
+Dailekh,2015/16,new,1578,23,1601,Status Report 2015-17
+Dang,2015/16,new,8272,221,8493,Status Report 2015-17
+Darchula,2015/16,new,805,2,807,Status Report 2015-17
+Dhading,2015/16,new,5180,359,5539,Status Report 2015-17
+Dhankuta,2015/16,new,3601,164,3765,Status Report 2015-17
+Dhanusa,2015/16,new,19890,56,19946,Status Report 2015-17
+Dolakha,2015/16,new,2493,423,2916,Status Report 2015-17
+Dolpa,2015/16,new,70,16,86,Status Report 2015-17
+Doti,2015/16,new,471,9,480,Status Report 2015-17
+Gorkha,2015/16,new,4560,268,4828,Status Report 2015-17
+Gulmi,2015/16,new,4281,71,4352,Status Report 2015-17
+Humla,2015/16,new,73,2,75,Status Report 2015-17
+Ilam,2015/16,new,5155,474,5629,Status Report 2015-17
+Jajarkot,2015/16,new,1428,7,1435,Status Report 2015-17
+Jhapa,2015/16,new,14521,1186,15707,Status Report 2015-17
+Jumla,2015/16,new,419,6,425,Status Report 2015-17
+Kailali,2015/16,new,2295,72,2367,Status Report 2015-17
+Kalikot,2015/16,new,507,4,511,Status Report 2015-17
+Kanchanpur,2015/16,new,2655,45,2700,Status Report 2015-17
+Kapilbastu,2015/16,new,7688,57,7745,Status Report 2015-17
+Kaski,2015/16,new,4434,223,4657,Status Report 2015-17
+Kathmandu,2015/16,new,3206,774,3980,Status Report 2015-17
+Kavrepalanchok,2015/16,new,4910,649,5559,Status Report 2015-17
+Khotang,2015/16,new,5914,251,6165,Status Report 2015-17
+Lalitpur,2015/16,new,1507,287,1794,Status Report 2015-17
+Lamjung,2015/16,new,3441,145,3586,Status Report 2015-17
+Mahottari,2015/16,new,15253,41,15294,Status Report 2015-17
+Makwanpur,2015/16,new,6340,814,7154,Status Report 2015-17
+Manang,2015/16,new,43,5,48,Status Report 2015-17
+Morang,2015/16,new,14419,702,15121,Status Report 2015-17
+Mugu,2015/16,new,204,1,205,Status Report 2015-17
+Mustang,2015/16,new,46,12,58,Status Report 2015-17
+Myagdi,2015/16,new,2597,92,2689,Status Report 2015-17
+Nawalparasi,2015/16,new,10448,242,10690,Status Report 2015-17
+Nuwakot,2015/16,new,4105,557,4662,Status Report 2015-17
+Okhaldhunga,2015/16,new,2702,188,2890,Status Report 2015-17
+Palpa,2015/16,new,4340,84,4424,Status Report 2015-17
+Panchthar,2015/16,new,5304,262,5566,Status Report 2015-17
+Parbat,2015/16,new,2804,67,2871,Status Report 2015-17
+Parsa,2015/16,new,4821,64,4885,Status Report 2015-17
+Pyuthan,2015/16,new,3363,44,3407,Status Report 2015-17
+Ramechhap,2015/16,new,3273,432,3705,Status Report 2015-17
+Rasuwa,2015/16,new,434,101,535,Status Report 2015-17
+Rautahat,2015/16,new,7716,70,7786,Status Report 2015-17
+Rolpa,2015/16,new,5443,101,5544,Status Report 2015-17
+Rukum,2015/16,new,3337,38,3375,Status Report 2015-17
+Rupandehi,2015/16,new,9738,158,9896,Status Report 2015-17
+Salyan,2015/16,new,4885,96,4981,Status Report 2015-17
+Sankhuwasabha,2015/16,new,2941,143,3084,Status Report 2015-17
+Saptari,2015/16,new,13360,44,13404,Status Report 2015-17
+Sarlahi,2015/16,new,12909,208,13117,Status Report 2015-17
+Sindhuli,2015/16,new,5368,344,5712,Status Report 2015-17
+Sindhupalchok,2015/16,new,4298,970,5268,Status Report 2015-17
+Siraha,2015/16,new,14483,25,14508,Status Report 2015-17
+Solukhumbu,2015/16,new,1390,278,1668,Status Report 2015-17
+Sunsari,2015/16,new,10830,388,11218,Status Report 2015-17
+Surkhet,2015/16,new,2875,53,2928,Status Report 2015-17
+Syangja,2015/16,new,5871,129,6000,Status Report 2015-17
+Tanahu,2015/16,new,6546,166,6712,Status Report 2015-17
+Taplejung,2015/16,new,2553,137,2690,Status Report 2015-17
+Terhathum,2015/16,new,2399,84,2483,Status Report 2015-17
+Udayapur,2015/16,new,5563,283,5846,Status Report 2015-17
+Achham,2016/17,new,473,6,479,Status Report 2015-17
+Arghakhanchi,2016/17,new,2704,44,2748,Status Report 2015-17
+Baglung,2016/17,new,4465,86,4551,Status Report 2015-17
+Baitadi,2016/17,new,1246,12,1258,Status Report 2015-17
+Bajhang,2016/17,new,395,5,400,Status Report 2015-17
+Bajura,2016/17,new,459,12,471,Status Report 2015-17
+Banke,2016/17,new,5579,108,5687,Status Report 2015-17
+Bara,2016/17,new,8215,212,8427,Status Report 2015-17
+Bardiya,2016/17,new,4105,93,4198,Status Report 2015-17
+Bhaktapur,2016/17,new,703,140,843,Status Report 2015-17
+Bhojpur,2016/17,new,4515,290,4805,Status Report 2015-17
+Chitawan,2016/17,new,5257,414,5671,Status Report 2015-17
+Dadeldhura,2016/17,new,747,7,754,Status Report 2015-17
+Dailekh,2016/17,new,1586,25,1611,Status Report 2015-17
+Dang,2016/17,new,8269,254,8523,Status Report 2015-17
+Darchula,2016/17,new,909,7,916,Status Report 2015-17
+Dhading,2016/17,new,3916,485,4401,Status Report 2015-17
+Dhankuta,2016/17,new,3712,236,3948,Status Report 2015-17
+Dhanusa,2016/17,new,20638,55,20693,Status Report 2015-17
+Dolakha,2016/17,new,2065,428,2493,Status Report 2015-17
+Dolpa,2016/17,new,84,5,89,Status Report 2015-17
+Doti,2016/17,new,549,5,554,Status Report 2015-17
+Gorkha,2016/17,new,3869,256,4125,Status Report 2015-17
+Gulmi,2016/17,new,3733,90,3823,Status Report 2015-17
+Humla,2016/17,new,53,1,54,Status Report 2015-17
+Ilam,2016/17,new,5403,662,6065,Status Report 2015-17
+Jajarkot,2016/17,new,1412,22,1434,Status Report 2015-17
+Jhapa,2016/17,new,13841,1450,15291,Status Report 2015-17
+Jumla,2016/17,new,468,8,476,Status Report 2015-17
+Kailali,2016/17,new,2580,100,2680,Status Report 2015-17
+Kalikot,2016/17,new,487,5,492,Status Report 2015-17
+Kanchanpur,2016/17,new,2694,54,2748,Status Report 2015-17
+Kapilbastu,2016/17,new,6613,45,6658,Status Report 2015-17
+Kaski,2016/17,new,3780,240,4020,Status Report 2015-17
+Kathmandu,2016/17,new,2440,746,3186,Status Report 2015-17
+Kavrepalanchok,2016/17,new,4148,817,4965,Status Report 2015-17
+Khotang,2016/17,new,5659,287,5946,Status Report 2015-17
+Lalitpur,2016/17,new,1167,317,1484,Status Report 2015-17
+Lamjung,2016/17,new,3127,124,3251,Status Report 2015-17
+Mahottari,2016/17,new,15839,54,15893,Status Report 2015-17
+Makwanpur,2016/17,new,5075,981,6056,Status Report 2015-17
+Manang,2016/17,new,15,2,17,Status Report 2015-17
+Morang,2016/17,new,13417,807,14224,Status Report 2015-17
+Mugu,2016/17,new,170,6,176,Status Report 2015-17
+Mustang,2016/17,new,32,5,37,Status Report 2015-17
+Myagdi,2016/17,new,2430,127,2557,Status Report 2015-17
+Nawalparasi,2016/17,new,9609,222,9831,Status Report 2015-17
+Nuwakot,2016/17,new,3281,672,3953,Status Report 2015-17
+Okhaldhunga,2016/17,new,2148,191,2339,Status Report 2015-17
+Palpa,2016/17,new,4002,82,4084,Status Report 2015-17
+Panchthar,2016/17,new,4833,334,5167,Status Report 2015-17
+Parbat,2016/17,new,2542,59,2601,Status Report 2015-17
+Parsa,2016/17,new,5488,75,5563,Status Report 2015-17
+Pyuthan,2016/17,new,3187,28,3215,Status Report 2015-17
+Ramechhap,2016/17,new,2514,472,2986,Status Report 2015-17
+Rasuwa,2016/17,new,306,79,385,Status Report 2015-17
+Rautahat,2016/17,new,8974,79,9053,Status Report 2015-17
+Rolpa,2016/17,new,5114,104,5218,Status Report 2015-17
+Rukum,2016/17,new,3418,85,3503,Status Report 2015-17
+Rupandehi,2016/17,new,8079,152,8231,Status Report 2015-17
+Salyan,2016/17,new,5119,90,5209,Status Report 2015-17
+Sankhuwasabha,2016/17,new,2889,183,3072,Status Report 2015-17
+Saptari,2016/17,new,13340,34,13374,Status Report 2015-17
+Sarlahi,2016/17,new,14551,259,14810,Status Report 2015-17
+Sindhuli,2016/17,new,4498,420,4918,Status Report 2015-17
+Sindhupalchok,2016/17,new,3683,1072,4755,Status Report 2015-17
+Siraha,2016/17,new,16058,25,16083,Status Report 2015-17
+Solukhumbu,2016/17,new,1208,313,1521,Status Report 2015-17
+Sunsari,2016/17,new,9759,506,10265,Status Report 2015-17
+Surkhet,2016/17,new,2789,62,2851,Status Report 2015-17
+Syangja,2016/17,new,4919,141,5060,Status Report 2015-17
+Tanahu,2016/17,new,5666,151,5817,Status Report 2015-17
+Taplejung,2016/17,new,2472,137,2609,Status Report 2015-17
+Terhathum,2016/17,new,2333,107,2440,Status Report 2015-17
+Udayapur,2016/17,new,5517,374,5891,Status Report 2015-17
+Achham,2022/23,new,2749,227,2976,Labour Migration Report 2024
+Arghakhanchi,2022/23,new,5922,412,6334,Labour Migration Report 2024
+Baglung,2022/23,new,8902,572,9474,Labour Migration Report 2024
+Baitadi,2022/23,new,4271,148,4419,Labour Migration Report 2024
+Bajhang,2022/23,new,2305,115,2420,Labour Migration Report 2024
+Bajura,2022/23,new,1814,139,1953,Labour Migration Report 2024
+Banke,2022/23,new,7133,589,7722,Labour Migration Report 2024
+Bara,2022/23,new,9488,635,10123,Labour Migration Report 2024
+Bardiya,2022/23,new,6556,455,7011,Labour Migration Report 2024
+Bhaktapur,2022/23,new,2371,455,2826,Labour Migration Report 2024
+Bhojpur,2022/23,new,5706,721,6427,Labour Migration Report 2024
+Chitawan,2022/23,new,7869,1726,9595,Labour Migration Report 2024
+Dadeldhura,2022/23,new,2232,123,2355,Labour Migration Report 2024
+Dailekh,2022/23,new,3241,175,3416,Labour Migration Report 2024
+Dang,2022/23,new,11835,1035,12870,Labour Migration Report 2024
+Darchula,2022/23,new,2046,114,2160,Labour Migration Report 2024
+Dhading,2022/23,new,7316,1680,8996,Labour Migration Report 2024
+Dhankuta,2022/23,new,4643,658,5301,Labour Migration Report 2024
+Dhanusa,2022/23,new,18971,208,19179,Labour Migration Report 2024
+Dolakha,2022/23,new,3776,1145,4921,Labour Migration Report 2024
+Dolpa,2022/23,new,388,57,445,Labour Migration Report 2024
+Doti,2022/23,new,890,25,915,Labour Migration Report 2024
+Gorkha,2022/23,new,6373,1056,7429,Labour Migration Report 2024
+Gulmi,2022/23,new,5790,413,6203,Labour Migration Report 2024
+Humla,2022/23,new,427,52,479,Labour Migration Report 2024
+Ilam,2022/23,new,5293,1358,6651,Labour Migration Report 2024
+Jajarkot,2022/23,new,2572,105,2677,Labour Migration Report 2024
+Jhapa,2022/23,new,15717,4033,19750,Labour Migration Report 2024
+Jumla,2022/23,new,839,36,875,Labour Migration Report 2024
+Kailali,2022/23,new,4782,420,5202,Labour Migration Report 2024
+Kalikot,2022/23,new,828,45,873,Labour Migration Report 2024
+Kanchanpur,2022/23,new,4806,244,5050,Labour Migration Report 2024
+Kapilbastu,2022/23,new,7868,292,8160,Labour Migration Report 2024
+Kaski,2022/23,new,5544,1123,6667,Labour Migration Report 2024
+Kathmandu,2022/23,new,2964,1602,4566,Labour Migration Report 2024
+Kavrepalanchok,2022/23,new,6452,2219,8671,Labour Migration Report 2024
+Khotang,2022/23,new,5939,604,6543,Labour Migration Report 2024
+Lalitpur,2022/23,new,1829,800,2629,Labour Migration Report 2024
+Lamjung,2022/23,new,4033,524,4557,Labour Migration Report 2024
+Mahottari,2022/23,new,15100,226,15326,Labour Migration Report 2024
+Makwanpur,2022/23,new,6771,2532,9303,Labour Migration Report 2024
+Manang,2022/23,new,165,31,196,Labour Migration Report 2024
+Morang,2022/23,new,14731,2685,17416,Labour Migration Report 2024
+Mugu,2022/23,new,470,21,491,Labour Migration Report 2024
+Mustang,2022/23,new,151,36,187,Labour Migration Report 2024
+Myagdi,2022/23,new,2752,444,3196,Labour Migration Report 2024
+Nawalparasi,2022/23,new,12755,1219,13974,Labour Migration Report 2024
+Nuwakot,2022/23,new,5128,1793,6921,Labour Migration Report 2024
+Okhaldhunga,2022/23,new,3333,452,3785,Labour Migration Report 2024
+Palpa,2022/23,new,5413,386,5799,Labour Migration Report 2024
+Panchthar,2022/23,new,5480,695,6175,Labour Migration Report 2024
+Parbat,2022/23,new,3252,305,3557,Labour Migration Report 2024
+Parsa,2022/23,new,5157,189,5346,Labour Migration Report 2024
+Pyuthan,2022/23,new,4206,143,4349,Labour Migration Report 2024
+Ramechhap,2022/23,new,4292,1121,5413,Labour Migration Report 2024
+Rasuwa,2022/23,new,814,318,1132,Labour Migration Report 2024
+Rautahat,2022/23,new,10427,326,10753,Labour Migration Report 2024
+Rolpa,2022/23,new,6213,349,6562,Labour Migration Report 2024
+Rukum,2022/23,new,4710,286,4996,Labour Migration Report 2024
+Rupandehi,2022/23,new,12127,1115,13242,Labour Migration Report 2024
+Salyan,2022/23,new,7317,380,7697,Labour Migration Report 2024
+Sankhuwasabha,2022/23,new,3800,417,4217,Labour Migration Report 2024
+Saptari,2022/23,new,12819,129,12948,Labour Migration Report 2024
+Sarlahi,2022/23,new,15164,776,15940,Labour Migration Report 2024
+Sindhuli,2022/23,new,6567,1161,7728,Labour Migration Report 2024
+Sindhupalchok,2022/23,new,6067,2482,8549,Labour Migration Report 2024
+Siraha,2022/23,new,14119,111,14230,Labour Migration Report 2024
+Solukhumbu,2022/23,new,2344,800,3144,Labour Migration Report 2024
+Sunsari,2022/23,new,11262,1419,12681,Labour Migration Report 2024
+Surkhet,2022/23,new,4588,304,4892,Labour Migration Report 2024
+Syangja,2022/23,new,6854,713,7567,Labour Migration Report 2024
+Tanahu,2022/23,new,7097,853,7950,Labour Migration Report 2024
+Taplejung,2022/23,new,2719,380,3099,Labour Migration Report 2024
+Terhathum,2022/23,new,2608,253,2861,Labour Migration Report 2024
+Udayapur,2022/23,new,7008,1036,8044,Labour Migration Report 2024
+Achham,2023/24,new,3510,286,3796,Labour Migration Report 2024
+Arghakhanchi,2023/24,new,4991,531,5522,Labour Migration Report 2024
+Baglung,2023/24,new,7783,899,8682,Labour Migration Report 2024
+Baitadi,2023/24,new,2980,224,3204,Labour Migration Report 2024
+Bajhang,2023/24,new,2037,164,2201,Labour Migration Report 2024
+Bajura,2023/24,new,1563,172,1735,Labour Migration Report 2024
+Banke,2023/24,new,5850,810,6660,Labour Migration Report 2024
+Bara,2023/24,new,8357,652,9009,Labour Migration Report 2024
+Bardiya,2023/24,new,5300,593,5893,Labour Migration Report 2024
+Bhaktapur,2023/24,new,2051,587,2638,Labour Migration Report 2024
+Bhojpur,2023/24,new,4398,613,5011,Labour Migration Report 2024
+Chitawan,2023/24,new,8708,2111,10819,Labour Migration Report 2024
+Dadeldhura,2023/24,new,1375,97,1472,Labour Migration Report 2024
+Dailekh,2023/24,new,2323,201,2524,Labour Migration Report 2024
+Dang,2023/24,new,9665,1217,10882,Labour Migration Report 2024
+Darchula,2023/24,new,1520,124,1644,Labour Migration Report 2024
+Dhading,2023/24,new,6535,1860,8395,Labour Migration Report 2024
+Dhankuta,2023/24,new,3534,635,4169,Labour Migration Report 2024
+Dhanusa,2023/24,new,19942,251,20193,Labour Migration Report 2024
+Dolakha,2023/24,new,3502,1286,4788,Labour Migration Report 2024
+Dolpa,2023/24,new,383,65,448,Labour Migration Report 2024
+Doti,2023/24,new,715,45,760,Labour Migration Report 2024
+Gorkha,2023/24,new,6356,1159,7515,Labour Migration Report 2024
+Gulmi,2023/24,new,5125,582,5707,Labour Migration Report 2024
+Humla,2023/24,new,443,62,505,Labour Migration Report 2024
+Ilam,2023/24,new,4868,1587,6455,Labour Migration Report 2024
+Jajarkot,2023/24,new,1878,120,1998,Labour Migration Report 2024
+Jhapa,2023/24,new,15406,4554,19960,Labour Migration Report 2024
+Jumla,2023/24,new,762,61,823,Labour Migration Report 2024
+Kailali,2023/24,new,4310,548,4858,Labour Migration Report 2024
+Kalikot,2023/24,new,706,51,757,Labour Migration Report 2024
+Kanchanpur,2023/24,new,3732,311,4043,Labour Migration Report 2024
+Kapilbastu,2023/24,new,7482,382,7864,Labour Migration Report 2024
+Kaski,2023/24,new,5177,1108,6285,Labour Migration Report 2024
+Kathmandu,2023/24,new,3334,1764,5098,Labour Migration Report 2024
+Kavrepalanchok,2023/24,new,5958,2294,8252,Labour Migration Report 2024
+Khotang,2023/24,new,4933,603,5536,Labour Migration Report 2024
+Lalitpur,2023/24,new,2054,985,3039,Labour Migration Report 2024
+Lamjung,2023/24,new,3831,575,4406,Labour Migration Report 2024
+Mahottari,2023/24,new,14496,268,14764,Labour Migration Report 2024
+Makwanpur,2023/24,new,7091,2720,9811,Labour Migration Report 2024
+Manang,2023/24,new,122,24,146,Labour Migration Report 2024
+Morang,2023/24,new,15045,3157,18202,Labour Migration Report 2024
+Mugu,2023/24,new,452,37,489,Labour Migration Report 2024
+Mustang,2023/24,new,166,51,217,Labour Migration Report 2024
+Myagdi,2023/24,new,2368,512,2880,Labour Migration Report 2024
+Nawalparasi,2023/24,new,12120,1601,13721,Labour Migration Report 2024
+Nuwakot,2023/24,new,5158,2152,7310,Labour Migration Report 2024
+Okhaldhunga,2023/24,new,2828,518,3346,Labour Migration Report 2024
+Palpa,2023/24,new,4839,500,5339,Labour Migration Report 2024
+Panchthar,2023/24,new,3723,618,4341,Labour Migration Report 2024
+Parbat,2023/24,new,2981,378,3359,Labour Migration Report 2024
+Parsa,2023/24,new,4368,215,4583,Labour Migration Report 2024
+Pyuthan,2023/24,new,3236,222,3458,Labour Migration Report 2024
+Ramechhap,2023/24,new,4042,1198,5240,Labour Migration Report 2024
+Rasuwa,2023/24,new,770,341,1111,Labour Migration Report 2024
+Rautahat,2023/24,new,8441,370,8811,Labour Migration Report 2024
+Rolpa,2023/24,new,6054,458,6512,Labour Migration Report 2024
+Rukum,2023/24,new,3224,285,3509,Labour Migration Report 2024
+Rupandehi,2023/24,new,12137,1216,13353,Labour Migration Report 2024
+Salyan,2023/24,new,4711,422,5133,Labour Migration Report 2024
+Sankhuwasabha,2023/24,new,3085,510,3595,Labour Migration Report 2024
+Saptari,2023/24,new,12394,163,12557,Labour Migration Report 2024
+Sarlahi,2023/24,new,12543,854,13397,Labour Migration Report 2024
+Sindhuli,2023/24,new,6149,1295,7444,Labour Migration Report 2024
+Sindhupalchok,2023/24,new,5612,2550,8162,Labour Migration Report 2024
+Siraha,2023/24,new,16655,174,16829,Labour Migration Report 2024
+Solukhumbu,2023/24,new,1872,766,2638,Labour Migration Report 2024
+Sunsari,2023/24,new,12101,1604,13705,Labour Migration Report 2024
+Surkhet,2023/24,new,3612,350,3962,Labour Migration Report 2024
+Syangja,2023/24,new,6329,896,7225,Labour Migration Report 2024
+Tanahu,2023/24,new,7155,1117,8272,Labour Migration Report 2024
+Taplejung,2023/24,new,2468,352,2820,Labour Migration Report 2024
+Terhathum,2023/24,new,2011,261,2272,Labour Migration Report 2024
+Udayapur,2023/24,new,6792,1223,8015,Labour Migration Report 2024
+Achham,2022/23,new+renewed,3064,244,3308,Labour Migration Report 2024
+Arghakhanchi,2022/23,new+renewed,8973,523,9496,Labour Migration Report 2024
+Baglung,2022/23,new+renewed,13855,708,14563,Labour Migration Report 2024
+Baitadi,2022/23,new+renewed,4940,178,5118,Labour Migration Report 2024
+Bajhang,2022/23,new+renewed,2568,123,2691,Labour Migration Report 2024
+Bajura,2022/23,new+renewed,2091,157,2248,Labour Migration Report 2024
+Banke,2022/23,new+renewed,10267,786,11053,Labour Migration Report 2024
+Bara,2022/23,new+renewed,13811,830,14641,Labour Migration Report 2024
+Bardiya,2022/23,new+renewed,8847,611,9458,Labour Migration Report 2024
+Bhaktapur,2022/23,new+renewed,2968,628,3596,Labour Migration Report 2024
+Bhojpur,2022/23,new+renewed,8168,930,9098,Labour Migration Report 2024
+Chitawan,2022/23,new+renewed,13431,2294,15725,Labour Migration Report 2024
+Dadeldhura,2022/23,new+renewed,2570,132,2702,Labour Migration Report 2024
+Dailekh,2022/23,new+renewed,3964,208,4172,Labour Migration Report 2024
+Dang,2022/23,new+renewed,16436,1327,17763,Labour Migration Report 2024
+Darchula,2022/23,new+renewed,2457,132,2589,Labour Migration Report 2024
+Dhading,2022/23,new+renewed,10293,2126,12419,Labour Migration Report 2024
+Dhankuta,2022/23,new+renewed,6922,893,7815,Labour Migration Report 2024
+Dhanusa,2022/23,new+renewed,39391,270,39661,Labour Migration Report 2024
+Dolakha,2022/23,new+renewed,5061,1510,6571,Labour Migration Report 2024
+Dolpa,2022/23,new+renewed,436,65,501,Labour Migration Report 2024
+Doti,2022/23,new+renewed,1104,31,1135,Labour Migration Report 2024
+Gorkha,2022/23,new+renewed,10248,1363,11611,Labour Migration Report 2024
+Gulmi,2022/23,new+renewed,10595,585,11180,Labour Migration Report 2024
+Humla,2022/23,new+renewed,474,60,534,Labour Migration Report 2024
+Ilam,2022/23,new+renewed,7872,1909,9781,Labour Migration Report 2024
+Jajarkot,2022/23,new+renewed,2968,121,3089,Labour Migration Report 2024
+Jhapa,2022/23,new+renewed,27651,5958,33609,Labour Migration Report 2024
+Jumla,2022/23,new+renewed,959,40,999,Labour Migration Report 2024
+Kailali,2022/23,new+renewed,6422,524,6946,Labour Migration Report 2024
+Kalikot,2022/23,new+renewed,956,50,1006,Labour Migration Report 2024
+Kanchanpur,2022/23,new+renewed,6696,315,7011,Labour Migration Report 2024
+Kapilbastu,2022/23,new+renewed,14713,409,15122,Labour Migration Report 2024
+Kaski,2022/23,new+renewed,10235,1511,11746,Labour Migration Report 2024
+Kathmandu,2022/23,new+renewed,5074,2602,7676,Labour Migration Report 2024
+Kavrepalanchok,2022/23,new+renewed,9004,2946,11950,Labour Migration Report 2024
+Khotang,2022/23,new+renewed,9010,821,9831,Labour Migration Report 2024
+Lalitpur,2022/23,new+renewed,2752,1117,3869,Labour Migration Report 2024
+Lamjung,2022/23,new+renewed,7336,704,8040,Labour Migration Report 2024
+Mahottari,2022/23,new+renewed,28659,296,28955,Labour Migration Report 2024
+Makwanpur,2022/23,new+renewed,9750,3405,13155,Labour Migration Report 2024
+Manang,2022/23,new+renewed,192,41,233,Labour Migration Report 2024
+Morang,2022/23,new+renewed,25848,3879,29727,Labour Migration Report 2024
+Mugu,2022/23,new+renewed,524,21,545,Labour Migration Report 2024
+Mustang,2022/23,new+renewed,189,54,243,Labour Migration Report 2024
+Myagdi,2022/23,new+renewed,4676,550,5226,Labour Migration Report 2024
+Nawalparasi,2022/23,new+renewed,22305,1690,23995,Labour Migration Report 2024
+Nuwakot,2022/23,new+renewed,7516,2416,9932,Labour Migration Report 2024
+Okhaldhunga,2022/23,new+renewed,4794,618,5412,Labour Migration Report 2024
+Palpa,2022/23,new+renewed,10028,524,10552,Labour Migration Report 2024
+Panchthar,2022/23,new+renewed,7954,950,8904,Labour Migration Report 2024
+Parbat,2022/23,new+renewed,5871,387,6258,Labour Migration Report 2024
+Parsa,2022/23,new+renewed,7533,264,7797,Labour Migration Report 2024
+Pyuthan,2022/23,new+renewed,6018,193,6211,Labour Migration Report 2024
+Ramechhap,2022/23,new+renewed,6047,1512,7559,Labour Migration Report 2024
+Rasuwa,2022/23,new+renewed,1002,392,1394,Labour Migration Report 2024
+Rautahat,2022/23,new+renewed,14857,397,15254,Labour Migration Report 2024
+Rolpa,2022/23,new+renewed,8964,435,9399,Labour Migration Report 2024
+Rukum,2022/23,new+renewed,5901,351,6252,Labour Migration Report 2024
+Rupandehi,2022/23,new+renewed,21275,1588,22863,Labour Migration Report 2024
+Salyan,2022/23,new+renewed,9133,459,9592,Labour Migration Report 2024
+Sankhuwasabha,2022/23,new+renewed,5510,555,6065,Labour Migration Report 2024
+Saptari,2022/23,new+renewed,21018,154,21172,Labour Migration Report 2024
+Sarlahi,2022/23,new+renewed,22714,1036,23750,Labour Migration Report 2024
+Sindhuli,2022/23,new+renewed,9006,1495,10501,Labour Migration Report 2024
+Sindhupalchok,2022/23,new+renewed,8181,3501,11682,Labour Migration Report 2024
+Siraha,2022/23,new+renewed,29512,134,29646,Labour Migration Report 2024
+Solukhumbu,2022/23,new+renewed,2978,1007,3985,Labour Migration Report 2024
+Sunsari,2022/23,new+renewed,20080,2116,22196,Labour Migration Report 2024
+Surkhet,2022/23,new+renewed,5895,388,6283,Labour Migration Report 2024
+Syangja,2022/23,new+renewed,13789,965,14754,Labour Migration Report 2024
+Tanahu,2022/23,new+renewed,13959,1108,15067,Labour Migration Report 2024
+Taplejung,2022/23,new+renewed,4100,492,4592,Labour Migration Report 2024
+Terhathum,2022/23,new+renewed,3954,337,4291,Labour Migration Report 2024
+Udayapur,2022/23,new+renewed,10409,1406,11815,Labour Migration Report 2024
+Achham,2023/24,new+renewed,3795,310,4105,Labour Migration Report 2024
+Arghakhanchi,2023/24,new+renewed,8172,683,8855,Labour Migration Report 2024
+Baglung,2023/24,new+renewed,12427,1028,13455,Labour Migration Report 2024
+Baitadi,2023/24,new+renewed,3660,247,3907,Labour Migration Report 2024
+Bajhang,2023/24,new+renewed,2280,185,2465,Labour Migration Report 2024
+Bajura,2023/24,new+renewed,1774,194,1968,Labour Migration Report 2024
+Banke,2023/24,new+renewed,9164,1023,10187,Labour Migration Report 2024
+Bara,2023/24,new+renewed,12539,883,13422,Labour Migration Report 2024
+Bardiya,2023/24,new+renewed,7856,762,8618,Labour Migration Report 2024
+Bhaktapur,2023/24,new+renewed,2835,819,3654,Labour Migration Report 2024
+Bhojpur,2023/24,new+renewed,6427,815,7242,Labour Migration Report 2024
+Chitawan,2023/24,new+renewed,15363,2885,18248,Labour Migration Report 2024
+Dadeldhura,2023/24,new+renewed,1773,111,1884,Labour Migration Report 2024
+Dailekh,2023/24,new+renewed,2999,231,3230,Labour Migration Report 2024
+Dang,2023/24,new+renewed,14512,1552,16064,Labour Migration Report 2024
+Darchula,2023/24,new+renewed,1974,144,2118,Labour Migration Report 2024
+Dhading,2023/24,new+renewed,9956,2350,12306,Labour Migration Report 2024
+Dhankuta,2023/24,new+renewed,5509,849,6358,Labour Migration Report 2024
+Dhanusa,2023/24,new+renewed,38801,306,39107,Labour Migration Report 2024
+Dolakha,2023/24,new+renewed,4974,1676,6650,Labour Migration Report 2024
+Dolpa,2023/24,new+renewed,441,71,512,Labour Migration Report 2024
+Doti,2023/24,new+renewed,958,50,1008,Labour Migration Report 2024
+Gorkha,2023/24,new+renewed,10444,1441,11885,Labour Migration Report 2024
+Gulmi,2023/24,new+renewed,10060,835,10895,Labour Migration Report 2024
+Humla,2023/24,new+renewed,491,70,561,Labour Migration Report 2024
+Ilam,2023/24,new+renewed,7347,2174,9521,Labour Migration Report 2024
+Jajarkot,2023/24,new+renewed,2256,140,2396,Labour Migration Report 2024
+Jhapa,2023/24,new+renewed,27816,6546,34362,Labour Migration Report 2024
+Jumla,2023/24,new+renewed,884,72,956,Labour Migration Report 2024
+Kailali,2023/24,new+renewed,6029,666,6695,Labour Migration Report 2024
+Kalikot,2023/24,new+renewed,838,57,895,Labour Migration Report 2024
+Kanchanpur,2023/24,new+renewed,5770,384,6154,Labour Migration Report 2024
+Kapilbastu,2023/24,new+renewed,14203,519,14722,Labour Migration Report 2024
+Kaski,2023/24,new+renewed,10113,1526,11639,Labour Migration Report 2024
+Kathmandu,2023/24,new+renewed,5859,2937,8796,Labour Migration Report 2024
+Kavrepalanchok,2023/24,new+renewed,8693,3144,11837,Labour Migration Report 2024
+Khotang,2023/24,new+renewed,7773,810,8583,Labour Migration Report 2024
+Lalitpur,2023/24,new+renewed,3022,1393,4415,Labour Migration Report 2024
+Lamjung,2023/24,new+renewed,7474,771,8245,Labour Migration Report 2024
+Mahottari,2023/24,new+renewed,27009,341,27350,Labour Migration Report 2024
+Makwanpur,2023/24,new+renewed,10192,3615,13807,Labour Migration Report 2024
+Manang,2023/24,new+renewed,150,29,179,Labour Migration Report 2024
+Morang,2023/24,new+renewed,26588,4509,31097,Labour Migration Report 2024
+Mugu,2023/24,new+renewed,499,38,537,Labour Migration Report 2024
+Mustang,2023/24,new+renewed,196,63,259,Labour Migration Report 2024
+Myagdi,2023/24,new+renewed,4187,601,4788,Labour Migration Report 2024
+Nawalparasi,2023/24,new+renewed,22493,2159,24652,Labour Migration Report 2024
+Nuwakot,2023/24,new+renewed,7744,2901,10645,Labour Migration Report 2024
+Okhaldhunga,2023/24,new+renewed,4264,689,4953,Labour Migration Report 2024
+Palpa,2023/24,new+renewed,9519,666,10185,Labour Migration Report 2024
+Panchthar,2023/24,new+renewed,5724,845,6569,Labour Migration Report 2024
+Parbat,2023/24,new+renewed,5711,487,6198,Labour Migration Report 2024
+Parsa,2023/24,new+renewed,6833,302,7135,Labour Migration Report 2024
+Pyuthan,2023/24,new+renewed,5362,287,5649,Labour Migration Report 2024
+Ramechhap,2023/24,new+renewed,5804,1627,7431,Labour Migration Report 2024
+Rasuwa,2023/24,new+renewed,1010,461,1471,Labour Migration Report 2024
+Rautahat,2023/24,new+renewed,12736,478,13214,Labour Migration Report 2024
+Rolpa,2023/24,new+renewed,8711,523,9234,Labour Migration Report 2024
+Rukum,2023/24,new+renewed,4345,347,4692,Labour Migration Report 2024
+Rupandehi,2023/24,new+renewed,21873,1733,23606,Labour Migration Report 2024
+Salyan,2023/24,new+renewed,6540,513,7053,Labour Migration Report 2024
+Sankhuwasabha,2023/24,new+renewed,4526,654,5180,Labour Migration Report 2024
+Saptari,2023/24,new+renewed,20231,229,20460,Labour Migration Report 2024
+Sarlahi,2023/24,new+renewed,20088,1155,21243,Labour Migration Report 2024
+Sindhuli,2023/24,new+renewed,8532,1641,10173,Labour Migration Report 2024
+Sindhupalchok,2023/24,new+renewed,7959,3629,11588,Labour Migration Report 2024
+Siraha,2023/24,new+renewed,30725,205,30930,Labour Migration Report 2024
+Solukhumbu,2023/24,new+renewed,2543,1000,3543,Labour Migration Report 2024
+Sunsari,2023/24,new+renewed,21600,2349,23949,Labour Migration Report 2024
+Surkhet,2023/24,new+renewed,4967,427,5394,Labour Migration Report 2024
+Syangja,2023/24,new+renewed,13699,1188,14887,Labour Migration Report 2024
+Tanahu,2023/24,new+renewed,14551,1432,15983,Labour Migration Report 2024
+Taplejung,2023/24,new+renewed,3599,465,4064,Labour Migration Report 2024
+Terhathum,2023/24,new+renewed,3090,338,3428,Labour Migration Report 2024
+Udayapur,2023/24,new+renewed,10246,1577,11823,Labour Migration Report 2024
