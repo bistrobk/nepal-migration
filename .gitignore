@@ -3,9 +3,11 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 # raw downloads (~73 MB, some files over 20 MB); see data-check.md for where each came from
-raw/
+/raw/
 # private note, no longer used
 ipums-request.md
 .Rhistory
 # LinkedIn draft, not part of the project
 linkedin-post.md
+# source PDF, not read by any script (see data-check.md)
+data/raw/census2011_absent/*.pdf
