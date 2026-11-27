@@ -153,3 +153,25 @@ One row per country × fiscal year (2022/23, 2023/24). From *Nepal Labour Migrat
 | new_total, new_female | g2g + individual new + agency new |
 
 **Checks:** each column sums to the printed Total row. One report typo: Morocco 2022/23 renewal T=10 but F+M=11, so the renewal total is 1 under the print.
+
+## Caste groups by district — `caste_2021_by_district.csv`, built by `src/build_missed_factors.py`
+One row per district (75-district key), census 2021. From the NSO caste/ethnicity report, Annex 1 (`raw/caste2021_report/report.pdf`).
+
+| Column | Meaning |
+|---|---|
+| population | all residents |
+| khas_arya, dalit, janajati, muslim, madhesi_other | people in each group (groups listed in the script) |
+| *_pct | each group as % of residents |
+
+**Note:** caste is from 2021 and is used as slow-changing structure for the 2001–11 and 2011–21 changes.
+
+## Young-male share — `young_male_2021.csv`, built by `src/build_missed_factors.py`
+One row per district. Census 2021 table Indv04 (population by five-year age group).
+
+| Column | Meaning |
+|---|---|
+| population | all residents |
+| male_15_34 | resident males aged 15–34 |
+| young_male_pct | male_15_34 as % of residents |
+
+**Note:** measured after the change, so used only as a robustness check (N12).

@@ -1,0 +1,657 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Why Nepal Left: explore every district, province, region and caste group</title>
+<style>
+:root{
+  --plane:#f9f9f9; --surface:#ffffff; --ink:#191919; --ink2:#666666; --grid:#e7e7e7; --axis:#c2c2c2;
+  --c1:#257de0; --c2:#f47230; --rest:#cfcfcf; --na:#ececec; --gapfill:#f1f1f1;
+  --s0:#cce3fd; --s1:#9dc8f7; --s2:#6aabf1; --s3:#338ced; --s4:#2370cd; --s5:#1757ac; --s6:#0e3d7e;
+  --d0:#1757ac; --d1:#519ced; --d2:#b6d5f8; --d3:#efefef; --d4:#f9c0c0; --d5:#ef7a7a; --d6:#c62f31;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){ :root:where(:not([data-theme="light"])){
+  --plane:#0b0b0b; --surface:#191919; --ink:#efefef; --ink2:#9c9c9c; --grid:#303030; --axis:#474747;
+  --c1:#338ced; --c2:#e76624; --rest:#474747; --na:#262626; --gapfill:#222222;
+  --s0:#0e3d7e; --s1:#1757ac; --s2:#2370cd; --s3:#338ced; --s4:#6aabf1; --s5:#9dc8f7; --s6:#cce3fd;
+  --d0:#84b9f3; --d1:#338ced; --d2:#1b4a80; --d3:#383838; --d4:#7a2a2b; --d5:#e0575a; --d6:#f59a9a;
+  color-scheme: dark;
+}}
+:root[data-theme="dark"]{
+  --plane:#0b0b0b; --surface:#191919; --ink:#efefef; --ink2:#9c9c9c; --grid:#303030; --axis:#474747;
+  --c1:#338ced; --c2:#e76624; --rest:#474747; --na:#262626; --gapfill:#222222;
+  --s0:#0e3d7e; --s1:#1757ac; --s2:#2370cd; --s3:#338ced; --s4:#6aabf1; --s5:#9dc8f7; --s6:#cce3fd;
+  --d0:#84b9f3; --d1:#338ced; --d2:#1b4a80; --d3:#383838; --d4:#7a2a2b; --d5:#e0575a; --d6:#f59a9a;
+  color-scheme: dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--plane);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:1320px;margin:0 auto;padding:20px 20px 60px}
+h1{font-size:22px;margin:0 0 2px;font-weight:650;letter-spacing:-.01em}
+h2{font-size:15px;margin:0;font-weight:620}
+.sub{color:var(--ink2);margin:0 0 14px}
+.filters{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:flex-end;
+  background:var(--plane);padding:10px 0 12px;border-bottom:1px solid var(--grid);margin-bottom:16px}
+.f{display:flex;flex-direction:column;gap:3px}
+.f label{font-size:12px;color:var(--ink2)}
+select,button{font:inherit;color:var(--ink);background:var(--surface);border:1px solid var(--axis);border-radius:8px;min-height:34px;padding:4px 10px}
+select{max-width:340px}
+#metric{max-width:420px}
+button{cursor:pointer}
+.seg{display:flex;border:1px solid var(--axis);border-radius:8px;overflow:hidden}
+.seg button{border:0;border-radius:0;min-width:56px}
+.seg button+button{border-left:1px solid var(--axis)}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--surface)}
+.seg .only{padding:6px 12px;color:var(--ink2)}
+.spacer{flex:1}
+.card{background:var(--surface);border-radius:12px;padding:16px;border:1px solid var(--grid);min-width:0}
+.card-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:8px}
+.hint{font-size:12px;color:var(--ink2)}
+.sel-head{display:flex;flex-wrap:wrap;gap:6px 16px;align-items:baseline;margin:0 0 12px}
+.sel-head .name{font-size:20px;font-weight:650}
+.sel-head .members{color:var(--ink2);font-size:13px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:16px}
+.kpi{background:var(--surface);border:1px solid var(--grid);border-radius:12px;padding:12px;cursor:pointer;text-align:left;min-height:0;display:block;width:100%}
+.kpi:hover{border-color:var(--axis)}
+.kpi[aria-current="true"]{outline:2px solid var(--ink);outline-offset:-2px}
+.kpi .l{font-size:12px;color:var(--ink2);line-height:1.3;min-height:31px}
+.kpi .v .u{font-size:14px;font-weight:550;color:var(--muted)}
+.kpi .v{font-size:24px;white-space:nowrap;font-weight:650;font-variant-numeric:tabular-nums;margin:2px 0}
+.kpi .n{font-size:12px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.grid2{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:16px;margin-bottom:16px}
+.grid2b{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-bottom:16px}
+@media (max-width:960px){.grid2,.grid2b{grid-template-columns:1fr}}
+#map{width:100%;height:auto;display:block}
+.dist{stroke:var(--surface);stroke-width:.6;cursor:pointer}
+.dist:hover{stroke:var(--ink);stroke-width:1.2}
+.outline{fill:none;stroke:var(--ink);stroke-width:1.8;pointer-events:none;stroke-linejoin:round}
+.legend{display:flex;flex-wrap:wrap;align-items:center;gap:6px 14px;font-size:12px;color:var(--ink2);margin-top:8px}
+.scale{display:flex;align-items:flex-start}
+.scale .b{display:flex;flex-direction:column;align-items:flex-start;width:52px}
+.scale .sw{width:52px;height:12px;border-right:2px solid var(--surface)}
+.scale .t{font-variant-numeric:tabular-nums;transform:translateX(-50%);white-space:nowrap;margin-top:2px;min-height:16px}
+.scale .b:first-child .t{transform:none}
+.key{display:inline-flex;align-items:center;gap:6px}
+.key i{display:inline-block;width:12px;height:12px;border-radius:3px}
+.key i.ln{height:3px;width:16px;border-radius:2px}
+#rankbox{height:470px;overflow:auto;position:relative}
+svg text{fill:var(--ink2);font-size:12px;font-variant-numeric:tabular-nums}
+svg text.strong{fill:var(--ink);font-weight:600}
+.grid{stroke:var(--grid);stroke-width:1}
+.axis{stroke:var(--axis);stroke-width:1}
+.line{fill:none;stroke-width:2;stroke-linejoin:round;stroke-linecap:round}
+.dot{stroke:var(--surface);stroke-width:2}
+.cross{stroke:var(--axis);stroke-width:1}
+.ref{stroke:var(--ink);stroke-width:1.2;stroke-dasharray:4 3}
+.halo{paint-order:stroke;stroke:var(--surface);stroke-width:4px;stroke-linejoin:round}
+.gap{fill:var(--gapfill)}
+.hit{fill:transparent;cursor:pointer}
+.row-hl{fill:var(--grid);opacity:.5}
+.note{font-size:12px;color:var(--ink2);margin:8px 0 0}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:right;padding:6px 8px;border-bottom:1px solid var(--grid);white-space:nowrap}
+th:first-child,td:first-child,th.l,td.l{text-align:left;white-space:normal}
+thead th{font-size:12px;color:var(--ink2);font-weight:550;position:sticky;top:0;background:var(--surface)}
+tbody tr.grp td{font-weight:650;color:var(--ink);padding-top:14px;border-bottom:1px solid var(--axis);cursor:default}
+tbody tr.m{cursor:pointer}
+tbody tr.m:hover{background:var(--plane)}
+tbody tr.cur{background:var(--plane);box-shadow:inset 3px 0 0 var(--c1)}
+td.neg{color:var(--ink2)}
+.tbl-wrap{overflow:auto;max-height:680px}
+#tip{position:fixed;z-index:50;pointer-events:none;background:var(--surface);color:var(--ink);border:1px solid var(--axis);
+  border-radius:8px;padding:8px 10px;font-size:12px;box-shadow:0 4px 16px rgba(0,0,0,.15);max-width:300px}
+#tip .tt-title{font-weight:650;margin-bottom:4px}
+#tip .tt-row{display:flex;align-items:center;gap:6px;font-variant-numeric:tabular-nums}
+#tip .tt-l{color:var(--ink2);flex:1}
+#tip .tt-v{font-weight:600}
+#tip .sw{width:10px;height:10px;border-radius:2px;display:inline-block}
+footer{color:var(--ink2);font-size:12px;margin-top:20px;line-height:1.6}
+.tabs{display:flex;gap:6px}
+.tabs button{min-height:28px;padding:2px 10px;font-size:12px}
+.tabs button[aria-pressed="true"]{background:var(--ink);color:var(--surface)}
+
+/* ---------- story ---------- */
+.st-hero{padding:28px 0 8px;max-width:860px}
+.st-kicker{font-size:12px;color:var(--ink2);text-transform:uppercase;letter-spacing:.06em;margin:0 0 6px}
+.st-hero h1{font-size:34px;margin:0 0 10px;letter-spacing:-.02em}
+.st-lede{font-size:17px;line-height:1.55;margin:0 0 20px}
+.st-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:0 0 8px}
+.st-stat{background:var(--surface);border:1px solid var(--grid);border-radius:12px;padding:14px 16px}
+.st-stat b{display:block;font-size:28px;font-weight:650;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.st-stat span{color:var(--ink2);font-size:13px}
+.st-sec{max-width:860px;margin:36px 0}
+.st-sec h2{font-size:22px;margin:0 0 12px;letter-spacing:-.01em}
+.st-sec p,.st-sec li{font-size:15px;line-height:1.6}
+.st-how{padding-left:20px;margin:0}
+.st-how li{margin:0 0 6px}
+.st-find{display:flex;gap:16px;padding:20px 0;border-top:1px solid var(--grid)}
+.st-num{flex:0 0 34px;height:34px;border-radius:50%;background:var(--ink);color:var(--surface);display:flex;align-items:center;justify-content:center;font-weight:650}
+.st-body{min-width:0;flex:1}
+.st-body h3{font-size:18px;margin:4px 0 6px}
+.st-body p{margin:0 0 8px}
+.st-mean{background:var(--surface);border-left:3px solid var(--c1);padding:8px 12px;border-radius:0 8px 8px 0}
+.st-fig{margin:12px 0 0}
+.st-fig img{display:block;max-width:100%;height:auto;background:#fff;border-radius:10px;border:1px solid var(--grid)}
+figcaption{font-size:12px;color:var(--ink2);margin-top:6px;line-height:1.5}
+.st-new{max-width:none}
+.st-new > p{max-width:860px}
+.st-new h2::before{content:"New";display:inline-block;font-size:11px;font-weight:650;text-transform:uppercase;letter-spacing:.06em;
+  background:var(--c2);color:#fff;border-radius:4px;padding:2px 6px;margin-right:8px;vertical-align:4px}
+.st-two{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:14px 0}
+@media (max-width:960px){.st-two{grid-template-columns:1fr}.st-stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.st-card{margin:0;background:var(--surface);border:1px solid var(--grid);border-radius:12px;padding:16px;min-width:0}
+.st-card h3{font-size:15px;margin:0 0 4px}
+.st-card .legend{margin:0 0 6px}
+.st-svg{display:block;width:100%;height:auto;font-size:12px}
+.st-svg .s1{fill:var(--c1)} .st-svg .s2{fill:var(--c2)}
+.st-svg .s1-z{stroke:var(--c1);stroke-width:2} .st-svg .s2-z{stroke:var(--c2);stroke-width:2}
+.st-svg .up{fill:var(--d5)} .st-svg .dn{fill:var(--d1)}
+.st-svg .gr{stroke:var(--grid)} .st-svg .zr{stroke:var(--axis);stroke-width:1.5}
+.st-svg .ax{fill:var(--ink2);font-size:11px} .st-svg .lb{fill:var(--ink)} .st-svg .vl{fill:var(--ink2);font-variant-numeric:tabular-nums}
+.st-svg .hit{fill:transparent;cursor:default} .st-svg .hit:hover{fill:var(--ink);fill-opacity:.04}
+.muted{color:var(--ink2)}
+.st-report{max-width:860px;margin:36px 0;background:var(--surface);border:1px solid var(--grid);border-radius:12px}
+.st-report > summary{cursor:pointer;padding:14px 16px;font-weight:650;font-size:15px}
+.st-rep-body{padding:0 20px 20px;border-top:1px solid var(--grid)}
+.st-rep-body h4{font-size:18px;margin:24px 0 8px} .st-rep-body h5{font-size:15px;margin:18px 0 6px}
+.st-rep-body p,.st-rep-body li{font-size:14px;line-height:1.6}
+.st-rep-body code{font-size:12px;background:var(--plane);padding:1px 4px;border-radius:4px}
+.st-tbl{overflow:auto;margin:10px 0}
+.st-tbl table{font-size:12px}
+.st-explore{font-size:22px;margin:44px 0 2px;padding-top:24px;border-top:1px solid var(--grid)}
+details.more{margin-bottom:16px}
+details.more > summary{cursor:pointer;color:var(--ink2);font-size:13px;padding:6px 0}
+.chk{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--ink2);min-height:32px}
+/* report tables: let text wrap */
+.st-tbl th,.st-tbl td{white-space:normal;text-align:left;vertical-align:top;line-height:1.45}
+.st-tbl td:first-child{min-width:140px}
+/* jump nav */
+html{scroll-behavior:smooth}
+.st-sec,.st-report,.st-explore{scroll-margin-top:56px}
+.st-nav{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;gap:4px;margin:20px 0 0;padding:8px 0;
+  background:color-mix(in srgb,var(--plane) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--grid)}
+.st-nav a{font-size:13px;color:var(--ink2);text-decoration:none;padding:4px 10px;border-radius:999px}
+.st-nav a:hover{color:var(--ink);background:var(--surface)}
+/* causes */
+.st-lede-s{color:var(--ink2)}
+.st-cause .st-fig{background:var(--surface);border:1px solid var(--grid);border-radius:12px;padding:16px}
+.st-cause .st-fig h3{font-size:15px;margin:0 0 4px}
+.st-out{border-left:3px solid var(--grid)}
+.st-out h3::before{content:"✕ ";color:var(--ink2)}
+.st-in{border-left:3px solid var(--c1)}
+.st-in h3::before{content:"✓ ";color:var(--ink)}
+.st-card p{margin:6px 0 0;font-size:14px}
+.st-sub{font-size:17px;margin:22px 0 8px}
+.st-causes{list-style:none;counter-reset:c;padding:0;margin:0}
+.st-causes li{counter-increment:c;position:relative;padding:8px 0 8px 40px;border-top:1px solid var(--grid)}
+.st-causes li::before{content:counter(c);position:absolute;left:0;top:8px;width:26px;height:26px;border-radius:50%;
+  border:1.5px solid var(--ink2);color:var(--ink);font-size:13px;font-weight:650;display:flex;align-items:center;justify-content:center}
+.st-note{margin:16px 0 0;padding:12px 16px;background:var(--surface);border-left:3px solid var(--c1);border-radius:0 8px 8px 0}
+.st-take{margin:16px 0 0;padding:12px 16px;background:var(--surface);border-left:3px solid var(--c2);border-radius:0 8px 8px 0}
+</style>
+</head>
+<body>
+<main>
+<!--__STORY__-->
+  <h2 class="st-explore" id="explore">Explore the data</h2>
+  <p class="sub">Pick an area and a measure. The main measures are shown first; tick “Show all” for the full list.</p>
+
+  <div class="filters" role="group" aria-label="Filters">
+    <div class="f"><label for="level">Level</label><select id="level"></select></div>
+    <div class="f"><label for="entity">Area</label><select id="entity"></select></div>
+    <div class="f"><label for="metric">Metric</label><select id="metric"></select></div>
+    <label class="chk"><input type="checkbox" id="allm"> Show all metrics</label>
+    <div class="f"><label>Census year</label><div class="seg" id="years"></div></div>
+    <div class="spacer"></div>
+    <div class="f"><label for="theme">Theme</label><button id="theme" type="button">Auto</button></div>
+  </div>
+
+  <div class="sel-head"><span class="name" id="selname"></span><span class="members" id="selmembers"></span></div>
+  <div class="kpis" id="kpis"></div>
+
+  <div class="grid2">
+    <section class="card">
+      <div class="card-h"><h2 id="maptitle"></h2><span class="hint">Click a district to select it or its group</span></div>
+      <svg id="map" role="img" aria-label="Map of Nepal's 75 districts"></svg>
+      <div class="legend" id="maplegend"></div>
+      <p class="note" id="mapnote"></p>
+    </section>
+    <section class="card">
+      <div class="card-h"><h2 id="ranktitle">Ranking</h2>
+        <div class="tabs"><button type="button" id="rk-bars" aria-pressed="true">Bars</button><button type="button" id="rk-table" aria-pressed="false">Table</button></div></div>
+      <div class="legend" id="ranklegend" style="margin:0 0 8px"></div>
+      <div id="rankbox"></div>
+    </section>
+  </div>
+
+  <div class="grid2b">
+    <section class="card">
+      <div class="card-h"><h2 id="trendtitle">Over time</h2></div>
+      <div class="legend" id="trendlegend" style="margin:0 0 4px"></div>
+      <div id="trend"></div>
+      <p class="note" id="trendnote"></p>
+    </section>
+    <section class="card">
+      <div class="card-h"><h2>Where people abroad live, 2021</h2><span class="hint">% of people abroad</span></div>
+      <div class="legend" id="destlegend" style="margin:0 0 4px"></div>
+      <div id="dest"></div>
+    </section>
+  </div>
+
+  <details class="more"><summary>More: labour permits by year</summary>
+  <section class="card" style="margin-bottom:16px">
+    <div class="card-h"><h2>New labour permits a year, per 1,000 residents</h2><span class="hint">Department of Foreign Employment, by fiscal year</span></div>
+    <div class="legend" id="permlegend" style="margin:0 0 4px"></div>
+    <div id="perm"></div>
+    <p class="note">New permits only (renewals left out). Rates use the 2011 census population up to 2016/17 and the 2021 census population after. District figures for 2017/18 to 2021/22 were not published.</p>
+  </section>
+  </details>
+
+  <details class="more"><summary>More: full profile table (every metric and year)</summary>
+  <section class="card">
+    <div class="card-h"><h2 id="proftitle">Full profile</h2><span class="hint">Every metric and year. Click a row to map it. Rank 1 = highest.</span></div>
+    <div class="tbl-wrap"><table id="profile"></table></div>
+  </section>
+  </details>
+
+  <footer>
+    Group values are built from counts (for example a province's people abroad divided by its population), not averages of district rates. Age, income, poverty and 2001 literacy exist only as district rates, so groups use a weighted mean. Change metrics are the difference between two census years, in percentage points for % metrics. A district's caste group is the group that is over half its people in the 2021 census (Khas-Arya, Janajati, or Madhesi and Muslim); if no group is over half, it is "Mixed". No district is Dalit-majority. The census does not count absentees by caste, so caste groups compare districts, not people.
+    Sources: CBS/NSO censuses 2001, 2011, 2021; Department of Foreign Employment permits; Nepal Human Development Report 2014 (income, poverty); UCDP GED and INSEC (conflict 1996–2006); Department of Roads strategic road network. Project: github.com/bistrobk/nepal-migration.
+  </footer>
+</main>
+<div id="tip" hidden></div>
+
+<script>
+const DATA = /*__DATA__*/null;
+const M = Object.fromEntries(DATA.metrics.map(m => [m.id, m]));
+const NAMES = Object.keys(DATA.map.paths);
+const LEVEL_IDS = ["district", "province", "belt", "region", "cluster", "caste"];
+const SUM_UNITS = new Set(["people", "households", "deaths"]);
+const DEST = [["india","India"],["middle_east","Gulf / Middle East"],["asean","Malaysia & ASEAN"],
+  ["other_asia","Other Asia"],["europe","Europe"],["north_america","North America"],["pacific","Australia & Pacific"]];
+const KPIS = [["absent_per100",2021],["absent_hh_pct",2021],["absent_female_pct",2021],["dest_india_pct",2021],
+  ["dest_middle_east_pct",2021],["median_age",2021],["literacy_pct",2021],["income_pc_ppp",2011]];
+const S = {lv: "district", e: "Kathmandu", m: "absent_per100", y: 2021, rankView: "bars"};
+
+const $ = s => document.querySelector(s);
+const SVGNS = "http://www.w3.org/2000/svg";
+function el(tag, attrs, parent){ const e = document.createElementNS(SVGNS, tag);
+  for (const k in (attrs || {})) e.setAttribute(k, attrs[k]); if (parent) parent.appendChild(e); return e; }
+function h(tag, cls, text, parent){ const e = document.createElement(tag); if (cls) e.className = cls;
+  if (text != null) e.textContent = text; if (parent) parent.appendChild(e); return e; }
+function txt(parent, x, y, s, attrs){ const t = el("text", Object.assign({x, y}, attrs || {}), parent); t.textContent = s; return t; }
+const key = (m, y) => m + "@" + y;
+function val(lv, e, m, y){ const r = DATA.levels[lv].values[e]; const v = r ? r[key(m, y)] : null; return v == null ? null : v; }
+function nat(m, y){ const v = DATA.nation.values[key(m, y)]; return v == null ? null : v; }
+function rkLab(lv, e, i, v){ const n = disp(lv, e); return v == null || /^\d/.test(n) ? n : (i + 1) + ". " + n; }
+function disp(lv, e){ if (lv === "province"){ const [n, ...rest] = e.split(" "); return rest.join(" ") + " Province"; } return e; }
+const isSum = m => SUM_UNITS.has(M[m].unit);
+
+function num(v, m){
+  if (v == null) return "–";
+  const d = M[m].fmt;
+  let s = Math.abs(v).toLocaleString("en", {minimumFractionDigits: d, maximumFractionDigits: d});
+  const sign = v < 0 ? "−" : (M[m].kind === "div" && v > 0 ? "+" : "");
+  return sign + s;
+}
+function fmtU(v, m){
+  if (v == null) return "no data";
+  const u = M[m].unit, s = num(v, m);
+  if (u === "%") return s + "%";
+  if (u === "points") return s + " pts";
+  if (u.endsWith("$")){ return (s[0] === "−" || s[0] === "+" ? s[0] + "$" + s.slice(1) : "$" + s) + (u.startsWith("PPP") ? " PPP" : ""); }
+  if (u === "index") return s;
+  return s + " " + u;
+}
+function axisFmt(v, m){
+  const a = Math.abs(v);
+  if (a >= 1e6) return (v / 1e6).toLocaleString("en", {maximumFractionDigits: 1}) + "M";
+  if (a >= 1e4) return (v / 1e3).toLocaleString("en", {maximumFractionDigits: 0}) + "k";
+  const s = v.toLocaleString("en", {maximumFractionDigits: 2});
+  return M[m].unit === "%" ? s + "%" : s;
+}
+function ticks(lo, hi, n){
+  n = n || 5; if (hi === lo) hi = lo + 1;
+  const raw = (hi - lo) / n, mag = 10 ** Math.floor(Math.log10(raw)), e = raw / mag;
+  const step = (e >= 7.5 ? 10 : e >= 3.5 ? 5 : e >= 1.5 ? 2 : 1) * mag;
+  const out = []; for (let v = Math.floor(lo / step) * step; v <= Math.ceil(hi / step) * step + step / 2; v += step) out.push(+v.toFixed(10));
+  return out;
+}
+function rankOf(lv, e, m, y){
+  const r = DATA.levels[lv].order.map(x => [x, val(lv, x, m, y)]).filter(a => a[1] != null).sort((a, b) => b[1] - a[1]);
+  const i = r.findIndex(a => a[0] === e); return i < 0 ? null : [i + 1, r.length];
+}
+function membersOf(lv, e){ return NAMES.filter(d => DATA.members[lv][d] === e); }
+
+// ------------------------------------------------------------ tooltip
+const tip = $("#tip");
+function showTip(ev, title, rows){
+  tip.replaceChildren(); h("div", "tt-title", title, tip);
+  for (const [sw, l, v] of rows){ const r = h("div", "tt-row", null, tip);
+    if (sw){ const s = h("span", "sw", null, r); s.style.background = sw; }
+    h("span", "tt-l", l, r); h("span", "tt-v", v, r); }
+  tip.hidden = false; moveTip(ev);
+}
+function moveTip(ev){
+  const p = 14, r = tip.getBoundingClientRect(); let x = ev.clientX + p, y = ev.clientY + p;
+  if (x + r.width > innerWidth - 8) x = ev.clientX - r.width - p;
+  if (y + r.height > innerHeight - 8) y = ev.clientY - r.height - p;
+  tip.style.left = Math.max(4, x) + "px"; tip.style.top = Math.max(4, y) + "px";
+}
+const hideTip = () => { tip.hidden = true; };
+document.addEventListener("mouseover", ev => { const t = ev.target.closest && ev.target.closest("[data-tip]"); if (!t) return;
+  try { const d = JSON.parse(t.dataset.tip); showTip(ev, d.t, d.r || []); } catch (e) {} });
+document.addEventListener("mousemove", ev => { if (!tip.hidden && ev.target.closest && ev.target.closest("[data-tip]")) moveTip(ev); });
+document.addEventListener("mouseout", ev => { if (ev.target.closest && ev.target.closest("[data-tip]")) hideTip(); });
+
+// ------------------------------------------------------------ state + controls
+function readHash(){
+  const p = new URLSearchParams(location.hash.slice(1));
+  if (LEVEL_IDS.includes(p.get("lv"))) S.lv = p.get("lv");
+  const ord = DATA.levels[S.lv].order;
+  S.e = ord.includes(p.get("e")) ? p.get("e") : (ord.includes(S.e) ? S.e : DATA.members[S.lv]["Kathmandu"]);
+  if (M[p.get("m")]) S.m = p.get("m");
+  const y = +p.get("y"); S.y = M[S.m].years.includes(y) ? y : M[S.m].years.at(-1);
+}
+function writeHash(){ history.replaceState(null, "", "#" + new URLSearchParams({lv: S.lv, e: S.e, m: S.m, y: S.y}).toString()); }
+
+function fillMetricOptions(){
+  const mSel = $("#metric"), all = $("#allm").checked; let grp = null, og = null; mSel.replaceChildren();
+  DATA.metrics.forEach(m => { if (!(all || m.core || m.id === S.m)) return;
+    if (m.group !== grp){ grp = m.group; og = document.createElement("optgroup"); og.label = grp; mSel.appendChild(og); }
+    const o = h("option", null, m.label, og); o.value = m.id; });
+  mSel.value = S.m;
+}
+function buildControls(){
+  const lvSel = $("#level"); LEVEL_IDS.forEach(l => { const o = h("option", null, DATA.levels[l].title, lvSel); o.value = l; });
+  const mSel = $("#metric"); let grp = null, og = null;
+  fillMetricOptions();
+  $("#allm").addEventListener("change", fillMetricOptions);
+  document.querySelectorAll("details.more").forEach(d => d.addEventListener("toggle", () => { if (d.open) render(); }));
+  lvSel.addEventListener("change", () => {
+    const anchor = membersOf(S.lv, S.e)[0]; S.lv = lvSel.value; S.e = DATA.members[S.lv][anchor]; render(); });
+  $("#entity").addEventListener("change", ev => select(ev.target.value));
+  mSel.addEventListener("change", () => setMetric(mSel.value));
+  const th = $("#theme"), modes = ["Auto", "Light", "Dark"];
+  th.addEventListener("click", () => { const i = (modes.indexOf(th.textContent) + 1) % 3; th.textContent = modes[i];
+    if (i === 0) document.documentElement.removeAttribute("data-theme"); else document.documentElement.dataset.theme = modes[i].toLowerCase(); });
+  $("#rk-bars").addEventListener("click", () => { S.rankView = "bars"; renderRank(); });
+  $("#rk-table").addEventListener("click", () => { S.rankView = "table"; renderRank(); });
+}
+function select(e){ S.e = e; render(); }
+function setMetric(m, y){ S.m = m; S.y = y && M[m].years.includes(y) ? y : (M[m].years.includes(S.y) ? S.y : M[m].years.at(-1)); render(); }
+
+function syncControls(){
+  $("#level").value = S.lv;
+  const es = $("#entity"); es.replaceChildren();
+  DATA.levels[S.lv].order.forEach(e => { const o = h("option", null, disp(S.lv, e), es); o.value = e; }); es.value = S.e;
+  fillMetricOptions();
+  const yb = $("#years"); yb.replaceChildren();
+  const ys = M[S.m].years;
+  if (ys.length === 1){ h("span", "only", ys[0] === 2001 && S.m.startsWith("ucdp") || S.m.startsWith("insec") ? "1996–2006" : String(ys[0]), yb); }
+  else ys.forEach(y => { const b = h("button", null, String(y), yb); b.type = "button"; b.setAttribute("aria-pressed", y === S.y);
+    b.addEventListener("click", () => { S.y = y; render(); }); });
+}
+
+// ------------------------------------------------------------ header + KPIs
+function renderHead(){
+  $("#selname").textContent = disp(S.lv, S.e) + (S.lv === "district" ? " district" : "");
+  const mem = membersOf(S.lv, S.e);
+  $("#selmembers").textContent = S.lv === "district" ? DATA.members.province[S.e] .replace(/^\d /, "") + " Province · " +
+    DATA.members.belt[S.e] + " · " + DATA.members.region[S.e] + " region · Cluster " + DATA.members.cluster[S.e] + " · " + DATA.members.caste[S.e]
+    : mem.length + " districts: " + mem.join(", ");
+  const k = $("#kpis"); k.replaceChildren();
+  KPIS.forEach(([m, y]) => {
+    const b = h("button", "kpi", null, k); b.type = "button";
+    if (S.m === m && S.y === y) b.setAttribute("aria-current", "true");
+    h("div", "l", M[m].label + " (" + y + ")", b);
+    { const fv = fmtU(val(S.lv, S.e, m, y), m), mt = fv.match(/^(\S+)(\s.+)$/), vd = h("div", "v", mt ? mt[1] : fv, b);
+      if (mt) h("span", "u", mt[2], vd); }
+    const r = rankOf(S.lv, S.e, m, y);
+    h("div", "n", "Nepal " + fmtU(nat(m, y), m) + (r ? " · rank " + r[0] + " of " + r[1] : ""), b);
+    b.addEventListener("click", () => setMetric(m, y));
+  });
+}
+
+// ------------------------------------------------------------ map
+function makeScale(vs, kind){
+  const s = [...vs].sort((a, b) => a - b);
+  let th;
+  if (kind === "div"){ const mx = Math.max(...s.map(Math.abs)) || 1; th = [1,2,3,4,5,6].map(i => -mx + i * 2 * mx / 7);
+    return {th, lo: -mx, hi: mx, color: v => "var(--d" + bin(v, th) + ")"}; }
+  if (s.length >= 14) th = [1,2,3,4,5,6].map(i => { const q = i / 7 * (s.length - 1), a = Math.floor(q); return s[a] + (s[Math.min(a + 1, s.length - 1)] - s[a]) * (q - a); });
+  else th = [1,2,3,4,5,6].map(i => s[0] + (s.at(-1) - s[0]) * i / 7);
+  return {th, lo: s[0], hi: s.at(-1), color: v => "var(--s" + bin(v, th) + ")"};
+}
+function bin(v, th){ let i = 0; while (i < th.length && v > th[i]) i++; return i; }
+
+function renderMap(){
+  const svg = $("#map"); svg.replaceChildren();
+  svg.setAttribute("viewBox", "0 0 " + DATA.map.w + " " + DATA.map.h);
+  const lv = S.lv, mem = DATA.members[lv], meta = M[S.m];
+  $("#maptitle").textContent = meta.label + ", " + (meta.group.startsWith("Conflict") ? "1996–2006" : S.y) + " · by " + DATA.levels[lv].title.toLowerCase();
+  const vs = DATA.levels[lv].order.map(e => val(lv, e, S.m, S.y)).filter(v => v != null);
+  const sc = makeScale(vs, meta.kind);
+  let anyNA = false;
+  NAMES.forEach(d => {
+    const g = mem[d], v = val(lv, g, S.m, S.y);
+    const p = el("path", {d: DATA.map.paths[d], class: "dist"}, svg);
+    p.style.fill = v == null ? "var(--na)" : sc.color(v); if (v == null) anyNA = true;
+    p.addEventListener("mousemove", ev => {
+      const r = rankOf(lv, g, S.m, S.y), rows = [[null, lv === "district" ? "Value" : disp(lv, g), fmtU(v, S.m)]];
+      if (r) rows.push([null, "Rank", r[0] + " of " + r[1]]);
+      if (!isSum(S.m)) rows.push([null, "Nepal", fmtU(nat(S.m, S.y), S.m)]);
+      showTip(ev, d + (lv === "district" ? "" : " district"), rows); });
+    p.addEventListener("mouseleave", hideTip);
+    p.addEventListener("click", () => select(g));
+  });
+  membersOf(lv, S.e).forEach(d => el("path", {d: DATA.map.paths[d], class: "outline"}, svg));
+  // legend
+  const lg = $("#maplegend"); lg.replaceChildren();
+  const scale = h("div", "scale", null, lg);
+  const edges = [sc.lo, ...sc.th];
+  for (let i = 0; i < 7; i++){ const b = h("div", "b", null, scale); const sw = h("div", "sw", null, b);
+    sw.style.background = "var(--" + (meta.kind === "div" ? "d" : "s") + i + ")";
+    h("div", "t", i === 0 ? num(sc.lo, S.m) : num(edges[i], S.m), b); }
+  const last = h("div", "b", null, scale); last.style.width = "auto"; h("div", "sw", null, last).style.width = "0";
+  h("div", "t", num(sc.hi, S.m), last);
+  if (anyNA){ const k = h("span", "key", null, lg); h("i", null, null, k).style.background = "var(--na)"; h("span", null, "No data", k); }
+  const k2 = h("span", "key", null, lg); const i2 = h("i", null, null, k2); i2.style.border = "2px solid var(--ink)"; i2.style.background = "transparent";
+  h("span", null, "Selected: " + disp(lv, S.e), k2);
+  const notes = [];
+  if (meta.note) notes.push(meta.note);
+  notes.push(vs.length >= 14 ? "Colour bins: sevenths of the " + vs.length + " values." : meta.kind === "div" ? "" : "Colour bins: equal steps from lowest to highest.");
+  if (meta.kind === "div") notes.push("Blue = fell, red = rose.");
+  $("#mapnote").textContent = notes.filter(Boolean).join(" ");
+}
+
+// ------------------------------------------------------------ ranking
+function renderRank(){
+  const box = $("#rankbox"); box.replaceChildren();
+  $("#rk-bars").setAttribute("aria-pressed", S.rankView === "bars"); $("#rk-table").setAttribute("aria-pressed", S.rankView === "table");
+  const lv = S.lv, m = S.m, y = S.y, nv = nat(m, y);
+  $("#ranktitle").textContent = "Ranking: " + DATA.levels[lv].order.length + " " + DATA.levels[lv].title.toLowerCase() + (lv === "district" ? "s" : lv === "region" || lv === "belt" ? "s" : lv === "province" ? "s" : "s");
+  const rows = DATA.levels[lv].order.map(e => [e, val(lv, e, m, y)]).sort((a, b) => (b[1] ?? -Infinity) - (a[1] ?? -Infinity));
+  const lg = $("#ranklegend"); lg.replaceChildren();
+  let k = h("span", "key", null, lg); h("i", null, null, k).style.background = "var(--c1)"; h("span", null, disp(lv, S.e), k);
+  k = h("span", "key", null, lg); h("i", null, null, k).style.background = "var(--rest)"; h("span", null, "Others", k);
+  if (!isSum(m) && nv != null){ k = h("span", "key", null, lg); const i = h("i", "ln", null, k); i.style.borderTop = "2px dashed var(--ink)"; i.style.height = "0"; h("span", null, "Nepal " + fmtU(nv, m), k); }
+  if (S.rankView === "table"){
+    const t = h("table", null, null, box), hr = h("tr", null, null, h("thead", null, null, t));
+    ["Rank", "Area", "Value", "vs Nepal"].forEach((s, i) => h("th", i === 1 ? "l" : null, s, hr));
+    const tb = h("tbody", null, null, t);
+    rows.forEach(([e, v], i) => { const tr = h("tr", "m" + (e === S.e ? " cur" : ""), null, tb);
+      h("td", null, v == null ? "–" : String(i + 1), tr); h("td", "l", disp(lv, e), tr); h("td", null, fmtU(v, m), tr);
+      h("td", null, v == null || nv == null || isSum(m) ? "–" : (v - nv >= 0 ? "+" : "−") + Math.abs(v - nv).toFixed(M[m].fmt), tr);
+      tr.addEventListener("click", () => select(e)); });
+    const cur = t.querySelector("tr.cur"); if (cur) box.scrollTop = cur.offsetTop - 120;
+    return;
+  }
+  const W = box.clientWidth - 4, RH = 24, vw = 74, top = 6;
+  const mctx = (renderRank._c ||= document.createElement("canvas").getContext("2d"));
+  mctx.font = "600 12px " + getComputedStyle(document.body).fontFamily;
+  const lw = Math.min(Math.round(W * 0.5), 16 + Math.max(...rows.map(([e], i) => mctx.measureText(rkLab(lv, e, i, 1)).width)));
+  const H = rows.length * RH + top + 8;
+  const svg = el("svg", {width: W, height: H, role: "img", "aria-label": "Ranked bars"}, box);
+  const all = rows.map(r => r[1]).filter(v => v != null).concat(!isSum(m) && nv != null ? [nv] : []);
+  let lo = Math.min(0, ...all), hi = Math.max(0, ...all); if (hi === lo) hi = lo + 1;
+  const X = v => lw + (v - lo) / (hi - lo) * (W - lw - vw);
+  el("line", {x1: X(0), x2: X(0), y1: top - 4, y2: H - 6, class: "axis"}, svg);
+  if (!isSum(m) && nv != null) el("line", {x1: X(nv), x2: X(nv), y1: top - 4, y2: H - 6, class: "ref"}, svg);
+  rows.forEach(([e, v], i) => {
+    const y0 = top + i * RH, sel = e === S.e;
+    if (sel) el("rect", {x: 0, y: y0, width: W, height: RH, class: "row-hl", rx: 4}, svg);
+    txt(svg, lw - 8, y0 + 16, rkLab(lv, e, i, v), {"text-anchor": "end", class: sel ? "strong" : ""});
+    if (v != null){
+      const a = X(Math.min(0, v)), b = X(Math.max(0, v));
+      const r = el("rect", {x: a, y: y0 + 5, width: Math.max(1, b - a), height: 14, rx: 3}, svg);
+      r.style.fill = sel ? "var(--c1)" : "var(--rest)";
+      txt(svg, (v >= 0 ? b : a) + (v >= 0 ? 6 : -6), y0 + 16, fmtU(v, m).replace(" per 1,000", "").replace(" per 100", ""), {"text-anchor": v >= 0 ? "start" : "end", class: sel ? "strong halo" : "halo"});
+    } else txt(svg, X(0) + 6, y0 + 16, "no data");
+    const hit = el("rect", {x: 0, y: y0, width: W, height: RH, class: "hit"}, svg);
+    hit.addEventListener("mousemove", ev => { const r = rankOf(lv, e, m, y); const rr = [[sel ? "var(--c1)" : "var(--rest)", M[m].label, fmtU(v, m)]];
+      if (!isSum(m)) rr.push(["var(--ink)", "Nepal", fmtU(nv, m)]); if (r) rr.push([null, "Rank", r[0] + " of " + r[1]]);
+      showTip(ev, disp(lv, e), rr); });
+    hit.addEventListener("mouseleave", hideTip);
+    hit.addEventListener("click", () => select(e));
+  });
+  const si = rows.findIndex(r => r[0] === S.e);
+  box.scrollTop = Math.max(0, top + si * RH - box.clientHeight / 2 + RH);
+}
+
+// ------------------------------------------------------------ line chart
+function legendInto(node, series, kind){
+  node.replaceChildren(); if (series.length < 2) return;
+  series.forEach(s => { const k = h("span", "key", null, node); const i = h("i", kind === "line" ? "ln" : null, null, k); i.style.background = s.color; h("span", null, s.name, k); });
+}
+function lineChart(host, o){
+  host.replaceChildren();
+  const W = Math.max(300, host.clientWidth), H = o.height || 250, ml = 54, mr = 104, mt = 12, mb = 30;
+  const svg = el("svg", {width: W, height: H, role: "img", "aria-label": o.label || "Line chart"}, host);
+  const all = o.series.flatMap(s => s.vals).filter(v => v != null);
+  if (!all.length){ txt(svg, W / 2, H / 2, "No data", {"text-anchor": "middle"}); return; }
+  const T = ticks(Math.min(0, ...all), Math.max(...all), 4), lo = T[0], hi = T.at(-1);
+  const x0 = Math.min(...o.xs), x1 = Math.max(...o.xs), pw = W - ml - mr, ph = H - mt - mb;
+  const X = v => ml + (x1 === x0 ? pw / 2 : (v - x0) / (x1 - x0) * pw), Y = v => mt + (hi - v) / (hi - lo) * ph;
+  (o.gaps || []).forEach(([a, b, lab]) => { el("rect", {x: X(a), y: mt, width: X(b) - X(a), height: ph, class: "gap"}, svg);
+    lab.forEach((l, i) => txt(svg, (X(a) + X(b)) / 2, mt + 16 + i * 14, l, {"text-anchor": "middle"})); });
+  T.forEach(t => { el("line", {x1: ml, x2: ml + pw, y1: Y(t), y2: Y(t), class: t === 0 ? "axis" : "grid"}, svg);
+    txt(svg, ml - 8, Y(t) + 4, axisFmt(t, o.m), {"text-anchor": "end"}); });
+  o.xs.forEach((x, i) => txt(svg, X(x), H - 10, o.xl[i], {"text-anchor": "middle"}));
+  const ends = [];
+  o.series.forEach(s => {
+    let d = "", prev = null;
+    o.xs.forEach((x, i) => { const v = s.vals[i]; if (v == null){ prev = null; return; }
+      d += (prev == null || (o.breakOver && x - prev > o.breakOver) ? "M" : "L") + X(x).toFixed(1) + "," + Y(v).toFixed(1); prev = x; });
+    el("path", {d, class: "line"}, svg).style.stroke = s.color;
+    o.xs.forEach((x, i) => { const v = s.vals[i]; if (v != null) el("circle", {cx: X(x), cy: Y(v), r: 4, class: "dot"}, svg).style.fill = s.color; });
+    let li = -1; s.vals.forEach((v, i) => { if (v != null) li = i; });
+    if (li >= 0) ends.push({y: Y(s.vals[li]), x: X(o.xs[li]) + 9, t: s.name + " " + num(s.vals[li], o.m)});
+  });
+  ends.sort((a, b) => a.y - b.y); for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 15) ends[i].y = ends[i - 1].y + 15;
+  ends.forEach(e => txt(svg, e.x, e.y + 4, e.t, {class: "strong"}));
+  const cross = el("line", {y1: mt, y2: mt + ph, class: "cross", visibility: "hidden"}, svg);
+  const rings = o.series.map(s => { const c = el("circle", {r: 6, class: "dot", visibility: "hidden"}, svg); c.style.fill = s.color; return c; });
+  const ov = el("rect", {x: ml - 12, y: 0, width: pw + 24, height: H, fill: "transparent"}, svg);
+  ov.addEventListener("mousemove", ev => {
+    const bx = svg.getBoundingClientRect(), mx = ev.clientX - bx.left;
+    let bi = 0; o.xs.forEach((x, i) => { if (Math.abs(X(x) - mx) < Math.abs(X(o.xs[bi]) - mx)) bi = i; });
+    cross.setAttribute("x1", X(o.xs[bi])); cross.setAttribute("x2", X(o.xs[bi])); cross.setAttribute("visibility", "visible");
+    o.series.forEach((s, j) => { const v = s.vals[bi]; rings[j].setAttribute("visibility", v == null ? "hidden" : "visible");
+      if (v != null){ rings[j].setAttribute("cx", X(o.xs[bi])); rings[j].setAttribute("cy", Y(v)); } });
+    showTip(ev, o.tipTitle ? o.tipTitle(bi) : o.xl[bi], o.series.map(s => [s.color, s.name, fmtU(s.vals[bi], o.m)]));
+  });
+  ov.addEventListener("mouseleave", () => { hideTip(); cross.setAttribute("visibility", "hidden"); rings.forEach(r => r.setAttribute("visibility", "hidden")); });
+}
+
+function renderTrend(){
+  let m = S.m, note = "";
+  if (M[m].years.length < 2){
+    const base = m.startsWith("d_") ? m.slice(2).replace(/_\d{4}$/, "") : m === "pop_growth" ? "population" : null;
+    if (base && M[base]) m = base;
+    else { m = "absent_per100"; note = "“" + M[S.m].label + "” has one year only, so this chart shows people abroad per 100."; }
+  }
+  const ys = M[m].years, nm = disp(S.lv, S.e);
+  const series = [{name: nm, color: "var(--c1)", vals: ys.map(y => val(S.lv, S.e, m, y))}];
+  if (!isSum(m)) series.push({name: "Nepal", color: "var(--c2)", vals: ys.map(y => nat(m, y))});
+  else note = (note ? note + " " : "") + "Counts are shown for the selection only.";
+  $("#trendtitle").textContent = M[m].label + ", census years";
+  legendInto($("#trendlegend"), series, "line");
+  lineChart($("#trend"), {xs: ys, xl: ys.map(String), series, m, label: M[m].label + " over time"});
+  $("#trendnote").textContent = note;
+}
+
+function renderPermits(){
+  const fys = DATA.fys, xs = fys.map(f => +f.slice(0, 4)), xl = fys.map(f => f.slice(2));
+  const series = [{name: disp(S.lv, S.e), color: "var(--c1)", vals: DATA.levels[S.lv].permits[S.e]},
+                  {name: "Nepal", color: "var(--c2)", vals: DATA.nation.permits}];
+  legendInto($("#permlegend"), series, "line");
+  const gi = xs.findIndex((x, i) => i > 0 && x - xs[i - 1] > 1);
+  lineChart($("#perm"), {xs, xl, series, m: "permits_2224", breakOver: 1, height: 240,
+    gaps: gi > 0 ? [[xs[gi - 1] + .35, xs[gi] - .35, ["No district data", "2017/18 to 2021/22"]]] : [],
+    tipTitle: i => "FY " + fys[i] + " · Nepal total " + DATA.nation.permits_total[i].toLocaleString("en"), label: "Labour permits per 1,000"});
+}
+
+function renderDest(){
+  const host = $("#dest"); host.replaceChildren();
+  const series = [{name: disp(S.lv, S.e), color: "var(--c1)", get: k => val(S.lv, S.e, "dest_" + k + "_pct", 2021)},
+                  {name: "Nepal", color: "var(--c2)", get: k => nat("dest_" + k + "_pct", 2021)}];
+  legendInto($("#destlegend"), series, "bar");
+  const W = Math.max(300, host.clientWidth), lw = 132, vw = 54, BH = 12, gap = 2, GH = 2 * BH + gap + 14, top = 4;
+  const H = DEST.length * GH + top + 22;
+  const svg = el("svg", {width: W, height: H, role: "img", "aria-label": "Destinations of people abroad"}, host);
+  const all = DEST.flatMap(([k]) => series.map(s => s.get(k))).filter(v => v != null);
+  const T = ticks(0, Math.max(...all, 1), 4), hi = T.at(-1);
+  const X = v => lw + v / hi * (W - lw - vw);
+  T.forEach(t => { el("line", {x1: X(t), x2: X(t), y1: top, y2: H - 20, class: t === 0 ? "axis" : "grid"}, svg);
+    txt(svg, X(t), H - 6, t + "%", {"text-anchor": "middle"}); });
+  DEST.forEach(([k, lab], i) => {
+    const y0 = top + i * GH + 4;
+    txt(svg, lw - 8, y0 + BH + 5, lab, {"text-anchor": "end"});
+    series.forEach((s, j) => { const v = s.get(k); if (v == null) return; const y = y0 + j * (BH + gap);
+      el("rect", {x: X(0), y, width: Math.max(1, X(v) - X(0)), height: BH, rx: 3}, svg).style.fill = s.color;
+      txt(svg, X(v) + 5, y + BH - 2, v.toFixed(1) + "%", {class: j === 0 ? "strong" : ""}); });
+    const hit = el("rect", {x: 0, y: y0 - 6, width: W, height: GH, class: "hit"}, svg);
+    hit.addEventListener("mousemove", ev => showTip(ev, lab, series.map(s => [s.color, s.name, fmtU(s.get(k), "dest_india_pct")])));
+    hit.addEventListener("mouseleave", hideTip);
+    hit.addEventListener("click", () => setMetric("dest_" + k + "_pct", 2021));
+  });
+}
+
+// ------------------------------------------------------------ profile table
+function renderProfile(){
+  const t = $("#profile"); t.replaceChildren();
+  $("#proftitle").textContent = "Full profile: " + disp(S.lv, S.e);
+  const hr = h("tr", null, null, h("thead", null, null, t));
+  ["Metric", "Year", disp(S.lv, S.e), "Nepal", "Difference", "Rank"].forEach(s => h("th", null, s, hr));
+  const tb = h("tbody", null, null, t); let grp = null;
+  DATA.metrics.forEach(m => {
+    if (m.group !== grp){ grp = m.group; const r = h("tr", "grp", null, tb); const c = h("td", null, grp, r); c.colSpan = 6; }
+    m.years.forEach(y => {
+      const v = val(S.lv, S.e, m.id, y), n = nat(m.id, y), r = rankOf(S.lv, S.e, m.id, y);
+      const tr = h("tr", "m" + (m.id === S.m && y === S.y ? " cur" : ""), null, tb);
+      h("td", null, m.label, tr);
+      h("td", null, m.group.startsWith("Conflict") ? "1996–2006" : m.id.startsWith("permits_0810") ? "2008–11" : m.id.includes("2224") || m.id === "permit_female_pct" ? "2022–24" : String(y), tr);
+      h("td", null, fmtU(v, m.id), tr);
+      h("td", null, fmtU(n, m.id), tr);
+      const dv = v != null && n != null && !SUM_UNITS.has(m.unit) ? v - n : null;
+      h("td", dv != null && dv < 0 ? "neg" : null, dv == null ? "–" : (dv >= 0 ? "+" : "−") + Math.abs(dv).toFixed(m.fmt), tr);
+      h("td", null, r ? r[0] + " of " + r[1] : "–", tr);
+      tr.addEventListener("click", () => { setMetric(m.id, y); $("#map").scrollIntoView({behavior: "smooth", block: "center"}); });
+    });
+  });
+}
+
+function render(){
+  S.y = M[S.m].years.includes(S.y) ? S.y : M[S.m].years.at(-1);
+  writeHash(); syncControls(); renderHead(); renderMap(); renderRank(); renderTrend(); renderDest(); renderPermits(); renderProfile();
+}
+
+buildControls(); readHash(); render();
+let rt; addEventListener("resize", () => { clearTimeout(rt); rt = setTimeout(render, 150); });
+addEventListener("hashchange", () => { readHash(); render(); });
+</script>
+</body>
+</html>

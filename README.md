@@ -31,7 +31,10 @@ Short report: [`report.md`](report.md). The whole project in one notebook: [`not
    | Remote mountains, low | 11 | 3.8 | |
 5. **Labour permits grew 2.8 times:** 164k (2008/09) to 460k (2023/24), not counting India. Women's share went from 1% to 13%.
    In 2022–24, Malaysia took 32% of new permits, the UAE 20% and Saudi Arabia 14%.
-6. **Students are a growing share.** They were 4% of absentees in 2001 and 10% in 2021 (209k people), and 38% of them are women.
+6. **Region explains most; war and roads very little.** Province explains 64% of the explained 2011–21 rise
+   (52% for 2001–11). Conflict explains 0–3%. Roads explain 2% (2011–21) and 10% (2001–11): with controls, a low-road to
+   high-road district (25th → 75th percentile) adds +0.55 per 100, but the effect disappears in a spatial model.
+7. **Students are a growing share.** They were 4% of absentees in 2001 and 10% in 2021 (209k people), and 38% of them are women.
    Richer, better-connected districts (Kathmandu valley, Chitawan, Kaski) send students. Poorer districts send workers.
    UNESCO's count of Nepali tertiary students abroad went from 5.9k (2001) to 139k (2024).
 
@@ -54,6 +57,7 @@ No microdata is used: every source below is a published table.
 | Destination (India share) | NPHC 2021 *International Migration*, Annex 25 | District, 2021 |
 | Labour permits | Department of Foreign Employment / labour migration reports, NRB | District, 2008/09–2023/24 |
 | Students abroad | Census 2021 (Hhld20/21), Population Monograph 2014, UNESCO UIS, MoEST NOC letters (news reports) | District 2021; national 2001–2024 |
+| Road network | Department of Roads SSRN 2015/16 (Strategic Road Network), via Open Data Nepal | District, 2015/16 |
 | Map | Survey Department official 2020 map (National GeoPortal) | 77 districts merged to 75 |
 
 The 77 districts of 2021 are merged back to the 75 of 2011: Nawalparasi East and West become one district, and so do Rukum East and West.
@@ -65,6 +69,7 @@ More detail on each file is in [`data/README.md`](data/README.md) and [`data-che
   literacy, electricity, mobile, internet, log income, and the starting migration level.
 - **Robustness:** influential points (Cook's D), trimming, WLS, Huber, conflict tertiles, spatial models (SLX, spatial error and lag;
   Moran's I = 0.63), leaving out one province at a time, bootstrap, and INSEC instead of UCDP.
+- **Roads and shares:** road density (SRN km per 100 km²) added to the models; dominance analysis splits R² between factors (`src/roads_n8.py`).
 - **Clusters:** k-means on standardised district features, k = 6 (silhouette 0.29).
 - **Students:** district shares from census 2021, compared with the UNESCO and NOC national series.
 
@@ -104,6 +109,7 @@ scripts, starting with `build_national.py`, `build_boundaries.py` and `build_dis
 - Rukum's 2001 count could not be read from the PDF, so it was solved from the national total.
 - The NOC figures come from news reports and do not always agree with each other. UNESCO's latest years are estimates.
 - There is no district-level study data for 2011.
+- Road data cover only the Strategic Road Network, not local or rural roads.
 
 ## Related work
 Sharma & Gibson (2019) on village conflict and emigration; Bohra-Mishra & Massey (2011) on violence and migration in Chitwan;

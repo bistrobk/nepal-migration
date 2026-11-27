@@ -9,10 +9,22 @@ and remittances are about a quarter of GDP. Over the same years the country move
 2. Which districts send the most people abroad, and what goes with it: war, education, connectivity, income? (75 districts, censuses 2001, 2011, 2021)
 3. How do labour migrants and students differ?
 
+**Short answers.**
+| Question | Answer |
+|---|---|
+| How did migration change, 1990–2024? | From small and India-bound to about ¼ of GDP in remittances. The district rate doubled in the 2000s (3.7 → 7.7 per 100), then stayed flat. |
+| Which districts send the most? | The far-west (12.8 per 100, 92% to India) and the western hills (12.4, Gulf-bound). Remote mountains are lowest (3.8). |
+| Did the war drive migration? | **No.** Conflict explains 3% of the 2001–11 rise and 0% of the 2011–21 rise. |
+| What does drive the differences? | **Region.** Province explains 52% of the 2001–11 rise and 64% of the 2011–21 rise. Literacy explains a further 20% of the first wave. |
+| Do roads matter? | **Only a little.** Roads explain 2% (2011–21) and 10% (2001–11), and the effect disappears in a spatial model. |
+| Students vs workers? | Richer districts send students, poorer send workers. Students were 9.6% of absentees in 2021; 38% of them are women. |
+
+**In one line:** where you live in Nepal predicts migration far better than anything else. War and roads explain very little.
+
 ## 2. Data
 The project uses only published tables: World Bank WDI and V-Dem for the national series, and census absentee tables for 2001,
 2011 and 2021. The 2001 table comes from Sharma 2014, Annex 2. It also uses UCDP conflict deaths (checked against INSEC),
-NHDR 2014 income, the NPHC 2021 destination annex, Department of Foreign Employment labour permits for 2008/09–2023/24,
+NHDR 2014 income, the Strategic Road Network (Department of Roads SSRN 2015/16, via Open Data Nepal), the NPHC 2021 destination annex, Department of Foreign Employment labour permits for 2008/09–2023/24,
 and UNESCO UIS and MoEST figures for students. The 2021 districts are merged back to the 75 of 2011.
 Full sources: `README.md` and `data-check.md`.
 
@@ -56,6 +68,32 @@ The rate doubled in the 2000s and then stayed flat. Districts with high rates cl
 
 ![Robustness](charts/07_robustness.png)
 
+### Roads, and how much each factor explains
+Road density is Strategic Road Network km per 100 km² (median 11.2, middle half 6.4–14.7). Script: `src/roads_n8.py`; full tables: `results/n8_roads.md`.
+
+- **Roads alone predict nothing** (−0.08, R² = 0.00).
+- **With the controls above,** roads go with a bigger 2011–21 rise: +0.74** (SE 0.29). Going from the 25th to the 75th
+  percentile of road density adds **+0.55 per 100**. The sign holds with income and India share (+0.62**), province effects (+0.58*),
+  WLS (+0.85**), the bootstrap [0.11, 1.40] and leaving out each province (0.40–0.84).
+- **But it is the region, not the road.** In a spatial error model the road effect falls to +0.11 (n.s., λ = 0.71).
+
+**How much each factor explains** (dominance analysis: each factor's average gain in R² across all subsets of the others):
+
+| Factor | 2001→2011 | 2011→2021 |
+|---|---|---|
+| Province (region) | 52% | 64% |
+| Starting migration level | 12% | 14% |
+| Literacy | 20% | 4% |
+| Mobile phones | — | 9% |
+| Electricity | — | 3% |
+| Income | 3% | 3% |
+| Road density | 10% | 2% |
+| Conflict deaths | 3% | 0% |
+| Model R² | 0.51 | 0.75 |
+
+![What explains the rise](charts/12_what_explains.png)
+![Roads](charts/11_roads.png)
+
 ## 5. Six kinds of migration district
 k-means on standardised features (rate, India share, women's share, literacy, internet, income, conflict); k = 6.
 
@@ -98,6 +136,7 @@ Saudi Arabia (14%), Qatar (9%) and Kuwait (6%). Europe took 8%, a new and growin
 - Labour permits leave out India. The 2021 mobile figure is a lower bound. No district data exist for 1991.
 - Rukum's 2001 count was solved from the national total. There is no district-level study data for 2011.
 - The NOC figures come from news reports and do not always agree.
+- The road data cover only the Strategic Road Network (about 13,000 km of highways and feeder roads), not local or rural roads.
 
 ## 8. What would come next
 - Use household microdata (NLSS, NLFS) to test conflict and education at the household level.

@@ -11,3 +11,6 @@ ipums-request.md
 linkedin-post.md
 # source PDF, not read by any script (see data-check.md)
 data/raw/census2011_absent/*.pdf
+
+# Word lock files
+~$*
