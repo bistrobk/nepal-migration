@@ -277,6 +277,18 @@ for m, a, b in [("absent_per100", 2001, 2011), ("absent_per100", 2011, 2021),
 META.append(dict(id="pop_growth", label="Population growth 2011→2021", group="Change", unit="%",
                  years=[2021], fmt=1, note="", kind="div"))
 
+DESTK = ["india", "middle_east", "asean", "other_asia", "europe", "north_america", "pacific"]
+
+
+def flow_of(ds):
+    """2021 census: who is abroad (work / study / other) and where (region) for districts ds."""
+    ab = int(d21.loc[ds, "absent_pop"].sum())
+    w, st = int(study.loc[ds, "workers_2021"].sum()), int(study.loc[ds, "students_2021"].sum())
+    dest = {k: int(d21.loc[ds, f"abs_{k}"].sum()) for k in DESTK}
+    return dict(abroad=ab, workers=w, students=st, other=max(0, ab - w - st), dest=dest,
+                unknown=max(0, ab - sum(dest.values())))
+
+
 nation = add_changes(agg(pd.Series("Nepal", index=names)))
 levels_out, members = {}, {}
 for lv, (title, groups) in LEVELS.items():
@@ -295,7 +307,8 @@ for lv, (title, groups) in LEVELS.items():
             popref = pop11 if int(fy[:4]) < 2018 else pop21
             row.append(round(1000 * ptab.loc[ds, fy].sum() / popref[ds].sum(), 2))
         pser[e] = row
-    levels_out[lv] = dict(title=title, order=order,
+    levels_out[lv] = dict(title=title, order=order, flow={e: flow_of([d for d in names if groups.get(d) == e])
+                                                       for e in order},
                           values={e: {k: (None if pd.isna(v) else round(float(v), 3))
                                       for k, v in df.loc[e].items()} for e in order},
                           permits=pser)
@@ -305,6 +318,25 @@ nat_row = nation.loc["Nepal"]
 nat_vals = {k: (None if pd.isna(v) else round(float(v), 3)) for k, v in nat_row.items()}
 nat_permits = [round(1000 * ptab[fy].sum() / (pop11 if int(fy[:4]) < 2018 else pop21).sum(), 2) for fy in FYS]
 nat_permits_total = [int(ptab[fy].sum()) for fy in FYS]
+nat_flow = flow_of(names)
+
+# permits by channel -> destination country, per FY (top 8 countries + other)
+pdest = pd.read_csv(D / "permits_by_destination.csv")
+CH = [("g2g", "Government (G2G)"), ("individual_new", "Individual"), ("agency_new", "Recruitment agency")]
+permflow = {}
+for fy, g in pdest.groupby("fy"):
+    g = g.set_index("country")
+    top = list(g.new_total.sort_values(ascending=False).index[:8])
+    rest = [c for c in g.index if c not in top]
+    links = []
+    for ci, (c, _) in enumerate(CH):
+        for ki, k in enumerate(top + ["Other countries"]):
+            rows = [k] if k != "Other countries" else rest
+            n, f = int(g.loc[rows, f"{c}_total"].sum()), int(g.loc[rows, f"{c}_female"].sum())
+            if n:
+                links.append([ci, ki, n, f])
+    permflow[fy] = dict(channels=[lab for _, lab in CH], countries=top + ["Other countries"], links=links,
+                        total=int(g.new_total.sum()), female=int(g.new_female.sum()))
 
 # sanity: national absent per 100 in 2021 from counts
 print("Nepal absent per 100, 2001/2011/2021:",
@@ -341,7 +373,7 @@ cent = {d: [round((geo.geometry[d].representative_point().x - minx) * kx * s, 1)
             round((maxy - geo.geometry[d].representative_point().y) * s, 1)] for d in names}
 
 DATA = dict(levels=levels_out, members=members, nation=dict(values=nat_vals, permits=nat_permits,
-            permits_total=nat_permits_total), metrics=META, fys=list(FYS),
+            permits_total=nat_permits_total, flow=nat_flow), permflow=permflow, metrics=META, fys=list(FYS),
             map=dict(w=W, h=round(H, 1), paths=paths, cent=cent))
 js = json.dumps(DATA, separators=(",", ":"), allow_nan=False)
 

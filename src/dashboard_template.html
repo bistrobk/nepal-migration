@@ -190,6 +190,10 @@ html{scroll-behavior:smooth}
   border:1.5px solid var(--ink2);color:var(--ink);font-size:13px;font-weight:650;display:flex;align-items:center;justify-content:center}
 .st-note{margin:16px 0 0;padding:12px 16px;background:var(--surface);border-left:3px solid var(--c1);border-radius:0 8px 8px 0}
 .st-take{margin:16px 0 0;padding:12px 16px;background:var(--surface);border-left:3px solid var(--c2);border-radius:0 8px 8px 0}
+.sk{overflow-x:auto}
+.sk-link{fill-opacity:.32;transition:fill-opacity .12s}
+.sk-link:hover{fill-opacity:.6}
+.sk-node{rx:2}
 </style>
 </head>
 <body>
@@ -240,6 +244,19 @@ html{scroll-behavior:smooth}
       <div id="dest"></div>
     </section>
   </div>
+
+  <section class="card" style="margin-bottom:16px">
+    <div class="card-h"><h2 id="sktitle">Who is abroad, and where</h2><span class="hint">2021 census, people abroad</span></div>
+    <p class="hint" style="margin:0 0 4px">Left: why people left. Right: where they live now. Band width = number of people. Hover a band for numbers.</p>
+    <div id="skflow" class="sk"></div>
+  </section>
+
+  <section class="card" style="margin-bottom:16px">
+    <div class="card-h"><h2>New labour permits: how people went, and where</h2><div class="seg" id="pfseg"></div></div>
+    <p class="hint" style="margin:0 0 4px">All Nepal. Left: how the permit was arranged. Right: destination country. Hover a band for the number of women.</p>
+    <div id="pflow" class="sk"></div>
+    <p class="note" id="pfnote"></p>
+  </section>
 
   <details class="more"><summary>More: labour permits by year</summary>
   <section class="card" style="margin-bottom:16px">
@@ -650,9 +667,99 @@ function renderProfile(){
   });
 }
 
+// ------------------------------------------------------------ sankey
+// cols: [[{id,name,color}]], links: [{s,t,v,color,tip:[title,rows]}]
+function sankey(host, cols, links, o){
+  host.replaceChildren();
+  const cs = getComputedStyle(host), inner = host.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+  const W = Math.max(o.minW || 520, Math.floor(inner)), H = o.height || 340, mt = o.mt || 8, mb = 8, nw = 12, gap = 12;
+  const svg = el("svg", {width: W, height: H, role: "img", "aria-label": o.label || "Flow diagram"}, host);
+  // size the label gutters from the real label widths
+  const lab = n => n.name + " · " + Math.max(n.vin || 0, n.vout || 0).toLocaleString("en");
+  const measure = list => Math.max(0, ...list.map(s => { const t = txt(svg, 0, 0, s, {}); const w = t.getComputedTextLength(); t.remove(); return w; }));
+  links = links.filter(l => l.v > 0);
+  const N = {}; cols.forEach((c, ci) => c.forEach((n, i) => { N[n.id] = Object.assign(n, {ci, i, vin: 0, vout: 0}); }));
+  links.forEach(l => { N[l.s].vout += l.v; N[l.t].vin += l.v; });
+  cols = cols.map(c => c.filter(n => Math.max(n.vin, n.vout) > 0));
+  if (!cols.every(c => c.length)){ txt(svg, W / 2, H / 2, "No data", {"text-anchor": "middle"}); return; }
+  const ph = H - mt - mb;
+  const k = Math.min(...cols.map(c => (ph - gap * (c.length - 1)) / c.reduce((a, n) => a + Math.max(n.vin, n.vout), 0)));
+  const lw = Math.ceil(measure(cols[0].map(lab))) + 10, rw = Math.ceil(measure(cols.at(-1).map(lab))) + 10;
+  const xs = cols.map((c, ci) => lw + ci * (W - lw - rw - nw) / (cols.length - 1));
+  cols.forEach((c, ci) => {
+    const tot = c.reduce((a, n) => a + Math.max(n.vin, n.vout) * k, 0) + gap * (c.length - 1);
+    let y = mt + (ph - tot) / 2;
+    c.forEach((n, i) => { n.x = xs[ci]; n.y = y; n.h = Math.max(n.vin, n.vout) * k; n.i = i; n.oo = 0; n.io = 0; y += n.h + gap; });
+  });
+  const ord = (a, b) => a.ci - b.ci || a.i - b.i;
+  links.sort((a, b) => ord(N[a.s], N[b.s]) || ord(N[a.t], N[b.t]));
+  const outs = {}, ins = {};
+  links.forEach(l => { (outs[l.s] = outs[l.s] || []).push(l); (ins[l.t] = ins[l.t] || []).push(l); });
+  Object.values(outs).forEach(a => a.sort((p, q) => ord(N[p.t], N[q.t])).forEach(l => { const n = N[l.s]; l.y0 = n.y + n.oo; n.oo += l.v * k; }));
+  Object.values(ins).forEach(a => a.sort((p, q) => ord(N[p.s], N[q.s])).forEach(l => { const n = N[l.t]; l.y1 = n.y + n.io; n.io += l.v * k; }));
+  links.forEach(l => {
+    const a = N[l.s], b = N[l.t], x0 = a.x + nw, x1 = b.x, xm = (x0 + x1) / 2, w = Math.max(1, l.v * k);
+    const d = `M${x0},${l.y0}C${xm},${l.y0} ${xm},${l.y1} ${x1},${l.y1}L${x1},${l.y1 + w}C${xm},${l.y1 + w} ${xm},${l.y0 + w} ${x0},${l.y0 + w}Z`;
+    const path = el("path", {d, class: "sk-link"}, svg); path.style.fill = l.color;
+    path.addEventListener("mousemove", ev => showTip(ev, l.tip[0], l.tip[1]));
+    path.addEventListener("mouseleave", hideTip);
+  });
+  const last = cols.length - 1;
+  cols.forEach((c, ci) => c.forEach(n => {
+    const r = el("rect", {x: n.x, y: n.y, width: nw, height: Math.max(1, n.h), class: "sk-node"}, svg); r.style.fill = n.color;
+    if (ci === 0) txt(svg, n.x - 6, n.y + n.h / 2 + 4, lab(n), {"text-anchor": "end"});
+    else if (ci === last) txt(svg, n.x + nw + 6, n.y + n.h / 2 + 4, lab(n), {});
+    else txt(svg, n.x + nw / 2, n.y - 6 > 10 ? n.y - 6 : n.y + n.h + 14, lab(n), {"text-anchor": "middle", class: "strong"});
+    if (n.tip){ r.addEventListener("mousemove", ev => showTip(ev, n.tip[0], n.tip[1])); r.addEventListener("mouseleave", hideTip); }
+  }));
+}
+
+const pctOf = (a, b) => b ? (100 * a / b).toFixed(1) + "%" : "–";
+function renderSankey(){
+  const host = $("#skflow");
+  let f = (DATA.levels[S.lv].flow || {})[S.e], name = disp(S.lv, S.e);
+  if (!f){ f = DATA.nation.flow; name = "Nepal"; }
+  $("#sktitle").textContent = "Who is abroad, and where: " + name;
+  const A = f.abroad, n = v => v.toLocaleString("en");
+  const left = [["workers", "Workers", "var(--c1)"], ["students", "Students", "var(--c2)"], ["other", "Other / not stated", "var(--rest)"]];
+  const right = DEST.map(([key, lab]) => [key, lab, f.dest[key] || 0]).sort((a, b) => b[2] - a[2]);
+  right.push(["unknown", "Not stated", f.unknown || 0]);
+  const cols = [left.map(([id, nm, color]) => ({id, name: nm, color})),
+                [{id: "abroad", name: "People abroad", color: "var(--ink2)"}],
+                right.map(([id, nm]) => ({id: "d_" + id, name: nm, color: id === "unknown" ? "var(--rest)" : "var(--s4)"}))];
+  const links = left.map(([id, nm, color]) => ({s: id, t: "abroad", v: f[id] || 0, color,
+      tip: [nm + " abroad", [[color, name, n(f[id] || 0)], [null, "Share of people abroad", pctOf(f[id] || 0, A)]]]}))
+    .concat(right.map(([id, nm, v]) => ({s: "abroad", t: "d_" + id, v, color: id === "unknown" ? "var(--rest)" : "var(--s4)",
+      tip: ["Living in " + nm, [[null, name, n(v)], [null, "Share of people abroad", pctOf(v, A)]]]})));
+  sankey(host, cols, links, {height: 340, mt: 22, label: "People abroad from " + name + " by reason and destination"});
+}
+
+let PF = null;
+function renderPermFlow(){
+  const fys = Object.keys(DATA.permflow || {}).sort();
+  if (!fys.length) return;
+  if (!PF || !fys.includes(PF)) PF = fys.at(-1);
+  const seg = $("#pfseg"); seg.replaceChildren();
+  fys.forEach(fy => { const b = h("button", null, fy, seg); b.setAttribute("aria-pressed", fy === PF);
+    b.addEventListener("click", () => { PF = fy; renderPermFlow(); }); });
+  const P = DATA.permflow[PF], n = v => v.toLocaleString("en");
+  const cc = ["var(--s2)", "var(--c2)", "var(--c1)"];
+  const chTot = P.channels.map((_, i) => P.links.filter(l => l[0] === i).reduce((a, l) => [a[0] + l[2], a[1] + l[3]], [0, 0]));
+  const coTot = P.countries.map((_, i) => P.links.filter(l => l[1] === i).reduce((a, l) => [a[0] + l[2], a[1] + l[3]], [0, 0]));
+  const cols = [P.channels.map((c, i) => ({id: "c" + i, name: c, color: cc[i],
+                  tip: [c, [[cc[i], "Permits", n(chTot[i][0])], [null, "Share of all", pctOf(chTot[i][0], P.total)], [null, "Women", n(chTot[i][1]) + " (" + pctOf(chTot[i][1], chTot[i][0]) + ")"]]]})),
+                P.countries.map((c, i) => ({id: "k" + i, name: c, color: "var(--ink2)",
+                  tip: [c, [[null, "Permits", n(coTot[i][0])], [null, "Share of all", pctOf(coTot[i][0], P.total)], [null, "Women", n(coTot[i][1]) + " (" + pctOf(coTot[i][1], coTot[i][0]) + ")"]]]}))];
+  const links = P.links.map(([ci, ki, v, fe]) => ({s: "c" + ci, t: "k" + ki, v, color: cc[ci],
+    tip: [P.channels[ci] + " → " + P.countries[ki], [[cc[ci], "Permits", n(v)], [null, "Women", n(fe) + " (" + pctOf(fe, v) + ")"]]]}));
+  sankey($("#pflow"), cols, links, {height: 360, label: "New labour permits by channel and destination, FY " + PF});
+  $("#pfnote").textContent = "FY " + PF + ": " + n(P.total) + " new permits, " + pctOf(P.female, P.total) + " to women. " +
+    "Top 8 countries shown; the rest are grouped. Source: Department of Foreign Employment, new permits only (renewals left out).";
+}
+
 function render(){
   S.y = M[S.m].years.includes(S.y) ? S.y : M[S.m].years.at(-1);
-  writeHash(); syncControls(); renderHead(); renderMap(); renderRank(); renderTrend(); renderDest(); renderPermits(); renderProfile();
+  writeHash(); syncControls(); renderHead(); renderMap(); renderRank(); renderTrend(); renderDest(); renderSankey(); renderPermFlow(); renderPermits(); renderProfile();
 }
 
 buildControls(); readHash(); render();
