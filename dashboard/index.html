@@ -403,7 +403,8 @@ html{scroll-behavior:smooth}
       <p class="note" id="trendnote"></p>
     </section>
     <section class="card">
-      <div class="card-h"><h2>Where people abroad live, 2021</h2><span class="hint">% of people abroad</span></div>
+      <div class="card-h"><h2 id="desttitle">Where people abroad live, 2021</h2><span class="hint">% of people abroad</span></div>
+      <p class="hint" id="destnote" style="margin:0 0 4px"></p>
       <div class="legend" id="destlegend" style="margin:0 0 4px"></div>
       <div id="dest"></div>
     </section>
@@ -550,6 +551,8 @@ function buildControls(){
   $("#rk-table").addEventListener("click", () => { S.rankView = "table"; renderRank(); });
 }
 function select(e){ S.e = e; render(); }
+// year to show metric m at: the chosen year if it has data, else the nearest earlier year, else its first year
+function yFor(m){ const ys = M[m].years; return ys.includes(S.y) ? S.y : (ys.filter(y => y <= S.y).at(-1) ?? ys[0]); }
 function setMetric(m, y){ S.m = m; S.y = y && M[m].years.includes(y) ? y : (M[m].years.includes(S.y) ? S.y : M[m].years.at(-1)); render(); }
 
 function syncControls(){
@@ -572,10 +575,10 @@ function renderHead(){
     DATA.members.belt[S.e] + " · " + DATA.members.region[S.e] + " region · Cluster " + DATA.members.cluster[S.e] + " · " + DATA.members.caste[S.e]
     : mem.length + " districts: " + mem.join(", ");
   const k = $("#kpis"); k.replaceChildren();
-  KPIS.forEach(([m, y]) => {
-    const b = h("button", "kpi", null, k); b.type = "button";
+  KPIS.forEach(([m]) => {
+    const y = yFor(m), b = h("button", "kpi", null, k); b.type = "button";
     if (S.m === m && S.y === y) b.setAttribute("aria-current", "true");
-    h("div", "l", M[m].label + " (" + y + ")", b);
+    h("div", "l", M[m].label + " (" + y + (y !== S.y ? " only" : "") + ")", b);
     { const fv = fmtU(val(S.lv, S.e, m, y), m), mt = fv.match(/^(\S+)(\s.+)$/), vd = h("div", "v", mt ? mt[1] : fv, b);
       if (mt) h("span", "u", mt[2], vd); }
     const r = rankOf(S.lv, S.e, m, y);
@@ -765,8 +768,11 @@ function renderPermits(){
 
 function renderDest(){
   const host = $("#dest"); host.replaceChildren();
-  const series = [{name: disp(S.lv, S.e), color: "var(--c1)", get: k => val(S.lv, S.e, "dest_" + k + "_pct", 2021)},
-                  {name: "Nepal", color: "var(--c2)", get: k => nat("dest_" + k + "_pct", 2021)}];
+  const dy = yFor("dest_india_pct");
+  $("#desttitle").textContent = "Where people abroad live, " + dy;
+  $("#destnote").textContent = dy !== S.y ? "Destination data exists only for the " + dy + " census." : "";
+  const series = [{name: disp(S.lv, S.e), color: "var(--c1)", get: k => val(S.lv, S.e, "dest_" + k + "_pct", dy)},
+                  {name: "Nepal", color: "var(--c2)", get: k => nat("dest_" + k + "_pct", dy)}];
   legendInto($("#destlegend"), series, "bar");
   const W = Math.max(300, host.clientWidth), lw = 132, vw = 54, BH = 12, gap = 2, GH = 2 * BH + gap + 14, top = 4;
   const H = DEST.length * GH + top + 22;
@@ -785,7 +791,7 @@ function renderDest(){
     const hit = el("rect", {x: 0, y: y0 - 6, width: W, height: GH, class: "hit"}, svg);
     hit.addEventListener("mousemove", ev => showTip(ev, lab, series.map(s => [s.color, s.name, fmtU(s.get(k), "dest_india_pct")])));
     hit.addEventListener("mouseleave", hideTip);
-    hit.addEventListener("click", () => setMetric("dest_" + k + "_pct", 2021));
+    hit.addEventListener("click", () => setMetric("dest_" + k + "_pct", dy));
   });
 }
 
