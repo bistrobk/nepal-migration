@@ -259,13 +259,14 @@ def build_story(root: Path) -> str:
          "Nepal is no longer in a fast rise. Migration is now a stable, large part of life.",
          fig("01_timeline.png", "National timeline of migration and remittances")),
         ("2", "Where you live matters most",
-         "We tested many possible reasons side by side. The province a district is in explains the biggest part of the "
-         "differences in the 2011–21 change (45%), and a third in 2001–11 (35%). The caste mix of a district comes second. "
+         "We tested many possible reasons side by side. The province a district is in explains about half of the "
+         "differences in the 2001–11 change (52%) and almost two-thirds in 2011–21 (64%). Once caste mix and other factors "
+         "are added, province still comes first (35% and then 45%), and caste mix comes second. "
          "Literacy mattered in the first wave, then faded.",
          "Migration runs through networks: once people from one area find work abroad, neighbours follow the same route.",
          fig("12_what_explains.png", "How much each factor explains the rise")),
         ("3", "The war and roads explain very little",
-         "Districts with more conflict deaths did not send more people abroad: conflict explains 3% and then 0%. "
+         "Districts with more conflict deaths did not send more people abroad: conflict explains 3% and then 0% (2% and 1% in the fuller model). "
          "Roads seem to help at first, but the effect disappears once we account for neighbouring districts being alike.",
          "The usual stories (\"people fled the war\", \"roads opened the door\") do not show up in the district data.",
          fig("11_roads.png", "Roads and migration")),
@@ -352,7 +353,9 @@ def build_story(root: Path) -> str:
 <section class="st-sec st-cause" id="causes">
   <h2>So what caused it?</h2>
   <p class="st-lede-s">Census data can show patterns, not prove causes. But it can rule some ideas out, and history fills in the rest.
-  The chart shows how much of the change in migration each factor explains, once the others are taken into account.</p>
+  The chart shows how much of the change in migration each factor explains, once the others are taken into account.
+  It uses the fuller model, which adds caste mix and other factors, so province's share is lower here than in the main model
+  (52% and then 64%).</p>
   <figure class="st-fig">
     <h3>Share of the explained change, by factor</h3>
     <div class="legend"><span class="key"><i style="background:var(--c1)"></i>2001–11</span><span class="key"><i style="background:var(--c2)"></i>2011–21</span></div>
@@ -367,7 +370,7 @@ def build_story(root: Path) -> str:
     </div>
     <div class="st-card st-in">
       <h3>What the data points to</h3>
-      <p><b>Region.</b> Province alone explains {dom["Region (province)"]["a"]}% and then {dom["Region (province)"]["b"]}%. Where you live matters most.</p>
+      <p><b>Region.</b> Even with caste and other factors added, province explains {dom["Region (province)"]["a"]}% and then {dom["Region (province)"]["b"]}%. Where you live matters most.</p>
       <p><b>Caste mix.</b> Janajati share explains {dom["Caste mix: Janajati share"]["a"]}% and then {dom["Caste mix: Janajati share"]["b"]}%.
       Districts with more Magar, Tamang, Rai, Gurung or Tharu people saw smaller rises; Khas-Arya-heavy hill districts saw bigger ones.
       Caste and region overlap, so part of "region" is really caste networks.</p>
