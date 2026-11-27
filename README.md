@@ -1,6 +1,8 @@
 # Why Nepal Left
 **War, education, connectivity and money: district migration 2001–2021, inside a 1990–2024 national story**
 
+**Live dashboard: https://bistrobk.github.io/nepal-migration/dashboard/**
+
 In 2021, about 2.2 million Nepalis were living abroad, roughly 1 in 13 people. This project asks two questions:
 how did migration change as Nepal went from democracy (1990) through civil war (1996–2006) to the remittance boom,
 and **which districts sent the most people abroad, and what goes with it?**
